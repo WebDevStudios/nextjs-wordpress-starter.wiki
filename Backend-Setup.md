@@ -1,13 +1,17 @@
+## Table of Contents <!-- omit in toc -->
+- [Dependencies](#dependencies)
+- [Install](#install)
+- [Enable Previews](#enable-previews)
 
 The following steps will stand up a local install of WordPress.
 
-### Dependencies
+## Dependencies
 
 Before you get started, make sure you have the following dependency installed on your computer:
 
 - [Local WP](https://localwp.com/)
 
-### Install
+## Install
 
 **Step 1: Download the Local WP export**
 
@@ -28,7 +32,7 @@ define('PREVIEW_SECRET_TOKEN', 'ANY_RANDOM_STRING');
 
 **Step 4: Start the `nextjs-wp` site**
 
-### Enable Previews
+## Enable Previews
 
 To enable previews, you'll need both a `PREVIEW_SECRET_TOKEN` constant in `wp-config.php` and `WORDPRESS_PREVIEW_SECRET` ENV variable in `.env`.
 

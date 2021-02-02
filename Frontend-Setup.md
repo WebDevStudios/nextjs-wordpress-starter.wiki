@@ -2,6 +2,9 @@
 - [Introduction](#introduction)
 - [Dependencies](#dependencies)
 - [Install](#install)
+- [Setup ENV Variables](#setup-env-variables)
+  - [Copy ENV file](#copy-env-file)
+  - [Pull ENV Variables from Vercel](#pull-env-variables-from-vercel)
 
 ## Introduction
 
@@ -12,7 +15,7 @@ The following steps will stand up a local install of Next.js.
 Before you get started, make sure you have the following dependencies installed on your computer:
 
 - [Node 12](https://nodejs.org/en/)
-- [Yarn](https://yarnpkg.com/)
+- [Yarn](https://yarnpkg.com/) or [NPM 6](https://nodejs.org/en/)
 - [Vercel CLI](https://vercel.com/download)
 
 ## Install
@@ -35,9 +38,13 @@ cd nextjs-wordpress-starter
 yarn
 ```
 
-**Step 4: Setup ENV Variables**
+## Setup ENV Variables
 
 ENV variables are like constants in `wp-config.php`. They're required in order for authentication and 3rd party services to work.
+
+*There are two possible ways to set them up!*
+
+### Copy ENV file
 
 Copy the [sample ENV file](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/staging/.env.sample), then modify it to match your credentials:
 
@@ -45,11 +52,9 @@ Copy the [sample ENV file](https://github.com/WebDevStudios/nextjs-wordpress-sta
 cp .env.sample .env
 ```
 
---OR--
+### Pull ENV Variables from Vercel
 
-[Link the project with Vercel](https://vercel.com/docs/cli#commands/overview/project-linking), then pull down the ENV variables:
-
-The preferred workflow is to add ENV variables to Vercel first, then pull them down.
+The preferred workflow is to add ENV variables to Vercel, then pull them down. If you plan on hosting with Vercel, you'll need to do this step anyway.
 
 **Step 1: Add ENV vars to Vercel**
 
