@@ -85,7 +85,7 @@ vercel init
 vercel env pull
 ```
 
-Now Next.js has what it needs to talk to 3rd party services.
+Now Next.js has what it needs to talk to 3rd party services. Learn more about the [ENV Variables](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables)
 
 ## Next Steps
 

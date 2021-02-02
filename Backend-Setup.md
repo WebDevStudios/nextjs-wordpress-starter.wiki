@@ -30,6 +30,8 @@ define('HEADLESS_FRONTEND_URL', 'http://localhost:3000/');
 define('PREVIEW_SECRET_TOKEN', 'ANY_RANDOM_STRING');
 ```
 
+Learn more about setting up [wp-config.php](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-config)
+
 **Step 4: Start the `nextjs-wp` site**
 
 ## Enable Previews
