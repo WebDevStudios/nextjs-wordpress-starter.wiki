@@ -11,7 +11,7 @@ Before you get started, make sure you have the following dependency installed on
 
 **Step 1: Download the Local WP export**
 
-- [nextjs-wp-01.29.2021.zip (162MB)](https://drive.google.com/file/d/1iTVxyTS6ezy6RUhba9CbAjZL1x3iZyv7/view?usp=sharing)
+- [nextjs-wp.zip (187MB)](https://drive.google.com/file/d/1Itihp6_XZ6r7QoJUPwkHUuVbPtXNomzL/view?usp=sharing)
 
 **Step 2: Import the .zip**
 
