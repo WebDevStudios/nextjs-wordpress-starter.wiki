@@ -29,7 +29,7 @@ define('HEADLESS_FRONTEND_URL', 'https://mywebsite.com');
 
 ## PREVIEW_SECRET_TOKEN
 
-The `PREVIEW_SECRET_TOKEN` is so Next.js can authenticate with WordPress in order to show post and page previews. It can be any random string, as long as it matches the `WORDPRESS_PREVIEW_SECRET` ENV variable on the frontend.
+The `PREVIEW_SECRET_TOKEN` is so Next.js can authenticate with WordPress in order to show post and page previews. It can be any random string, as long as it matches the `WORDPRESS_PREVIEW_SECRET` [ENV variable](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables#list-of-env-variables) on the frontend.
 
 ```php
 // Any random string
