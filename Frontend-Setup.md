@@ -1,3 +1,4 @@
+## Table of Contents <!-- omit in toc -->
 - [Introduction](#introduction)
 - [Dependencies](#dependencies)
 - [Install](#install)
