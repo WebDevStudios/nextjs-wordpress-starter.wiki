@@ -1,5 +1,10 @@
-Welcome to the nextjs-wordpress-starter wiki!
+WebDevStudios fork of the official Next.js WordPress [example](https://github.com/vercel/next.js/tree/canary/examples/cms-wordpress). Used as a starter for headless WordPress projects.
 
-**This project is still in active development**
+**This project is still in active development. Use at your own risk.**
 
-Please refer to the [README](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/staging/README.md)
+https://nextjs-wordpress-starter-staging.vercel.app/
+
+## Setup Instructions
+
+1. [Frontend Setup](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Frontend-Setup)
+2. [Backend Setup](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Backend-Setup)
