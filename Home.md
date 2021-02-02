@@ -4,10 +4,10 @@ WebDevStudios fork of the official Next.js WordPress [example](https://github.co
 
 https://nextjs-wordpress-starter-staging.vercel.app/
 
-## Table of Contents
-
-1. [Frontend Setup](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Frontend-Setup)
-2. [Backend Setup](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Backend-Setup)
+## Table of Contents <!-- omit in toc -->
+- [Why?](#why)
+- [How's this all work?](#hows-this-all-work)
+- [Next Steps](#next-steps)
 
 ## Why?
 
@@ -17,10 +17,12 @@ At WebDevStudios we believe that WordPress is so much more than a blog-- and our
 
 With this starter, we've figured out the "hard stuff" and placed the sum of our knowledge into something both the community and our future projects could use as a jumping off point.
 
-### How's this all work?
+## How's this all work?
 
 The frontend (Next.js) talks to the backend (WordPress) via GraphQL.
 
-<details>
 <img src="https://dl.dropbox.com/s/9wsal7szatfwt6g/nextjs-wordpress-starter-frontend-backend-graphic.png?dl=0" alt="A graphic showing the relationship between environments">
-</details>
+
+## Next Steps
+
+Head on over to the [Frontend Setup](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Frontend-Setup) doc to get started!
