@@ -5,6 +5,7 @@
 - [Setup ENV Variables](#setup-env-variables)
   - [Copy ENV file](#copy-env-file)
   - [Pull ENV Variables from Vercel](#pull-env-variables-from-vercel)
+- [Next Steps](#next-steps)
 
 ## Introduction
 
@@ -87,3 +88,7 @@ vercel env pull
 ```
 
 Now Next.js has what it needs to talk to 3rd party services.
+
+## Next Steps
+
+Head over the [Backend Setup](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Backend-Setup) docs to continue on with the project setup.
