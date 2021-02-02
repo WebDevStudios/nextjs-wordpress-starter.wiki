@@ -41,9 +41,7 @@ yarn
 
 ## Setup ENV Variables
 
-ENV variables are like constants in `wp-config.php`. They're required in order for authentication and 3rd party services to work.
-
-*There are two possible ways to set them up!*
+ENV variables are like constants in `wp-config.php`. They're required in order for authentication and 3rd party services to work. **There are two possible ways to set them up!**
 
 ### Copy ENV file
 
