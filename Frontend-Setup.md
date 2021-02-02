@@ -1,7 +1,12 @@
+- [Introduction](#introduction)
+- [Dependencies](#dependencies)
+- [Install](#install)
+
+## Introduction
 
 The following steps will stand up a local install of Next.js.
 
-### Dependencies
+## Dependencies
 
 Before you get started, make sure you have the following dependencies installed on your computer:
 
@@ -9,7 +14,7 @@ Before you get started, make sure you have the following dependencies installed 
 - [Yarn](https://yarnpkg.com/)
 - [Vercel CLI](https://vercel.com/download)
 
-### Install
+## Install
 
 **Step 1: Clone the repo**
 
@@ -42,8 +47,6 @@ cp .env.sample .env
 --OR--
 
 [Link the project with Vercel](https://vercel.com/docs/cli#commands/overview/project-linking), then pull down the ENV variables:
-
-<details>
 
 The preferred workflow is to add ENV variables to Vercel first, then pull them down.
 
@@ -78,5 +81,3 @@ vercel env pull
 ```
 
 Now Next.js has what it needs to talk to 3rd party services.
-
-</details>
