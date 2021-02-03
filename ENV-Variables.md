@@ -1,4 +1,4 @@
-## Table of Contents <!-- omit in toc -->
+# Table of Contents <!-- omit in toc -->
 - [Introduction](#introduction)
 - [.env.sample](#envsample)
 - [List of ENV variables](#list-of-env-variables)

@@ -1,10 +1,8 @@
 # Next.js WordPress Starter
 
-Hello. Thank you for visiting!
-
-* [Wiki Home](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki)
-* [View Demo](https://nextjs-wordpress-starter-staging.vercel.app/)
-* [Interested in contributing?](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/staging/.github/CONTRIBUTING.md)
+  * [Wiki Home](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki)
+  * [View Demo](https://nextjs-wordpress-starter-staging.vercel.app/)
+  * [Interested in contributing?](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/staging/.github/CONTRIBUTING.md)
 
 ## Local Setup
 
@@ -73,3 +71,7 @@ Hello. Thank you for visiting!
     * Algolia
     * Gravity Forms
     * WordPress SEO
+
+## WebDevStudios (Internal) Docs
+
+  *

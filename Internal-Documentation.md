@@ -1,0 +1,66 @@
+# Table of Contents <!-- omit in toc -->
+- [Introduction](#introduction)
+- [WordPress Github Repo](#wordpress-github-repo)
+- [WP Engine](#wp-engine)
+- [Chromatic](#chromatic)
+- [Migrate DB Pro](#migrate-db-pro)
+- [Algolia](#algolia)
+- [Copy WP Engine Environments](#copy-wp-engine-environments)
+
+## Introduction
+
+The following information pertains to internal tools and workflows required to maintain this Starter.
+
+## WordPress Github Repo
+
+There is a Github repo for WordPress. This repo manages plugins and the headless theme. Future projects should probably mimic this setup:
+
+https://github.com/WebDevStudios/nextjs-starter-wordpress
+
+**Note: There is no frontend for WordPress**-- but it is running a headless theme which houses `/acf-json` and other headless-related functions.
+
+## WP Engine
+
+There are 3 WordPress environments on WP Engine:
+
+- [Develop](https://nextjsdevstart.wpengine.com/wp-admin/)
+- [Staging](https://nextjsstgstart.wpengine.com/wp-admin/)
+- [Production](https://nextjs.wpengine.com/wp-admin)
+
+Use the orange "WebDevStudios Login" button to log in.
+
+## Chromatic
+
+This project supports UI review via Chromatic, which is triggered via Github Actions.
+
+View this project's [Chromatic](https://chromatic.com/library?appId=5fe0becf19ad53002147b034&branch=staging) by logging in with your WDS Github account.
+
+###1Password
+
+All of the credentials are in the following vault:
+
+```text
+1Password --> Next.js Starter
+```
+
+## Migrate DB Pro
+
+You can use Migrate DB Pro to pull databases and files. Please see 1password for credentials
+
+## Algolia
+
+The login and API credentials are in password.
+
+## Copy WP Engine Environments
+
+WP Engine supports [copying environments](https://wpengine.com/support/copy-site/). This should be done at the end of two week sprints (or as needed).
+
+**The following steps will copy Develop to Staging:**
+
+1. Log into the WP Engine [User Portal](https://my.wpengine.com/sites)
+2. Click on [Nextjsstgstart](https://my.wpengine.com/installs/nextjsstgstart)
+3. In the top right corner, click the "Copy environment" button
+4. Select the options:
+   ![screenshot](https://dl.dropbox.com/s/uvzm2trqbgbpyky/Screen%20Shot%202020-12-21%20at%2011.19.34%20AM.png?dl=0)
+5. Click "Preview copy" and a modal will appear to let you verify the options
+6. Click "Copy environment"

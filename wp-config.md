@@ -5,7 +5,7 @@
 
 ## Introduction
 
-At this time there are two constants required in `wp-config.php` to help the Next.js work with WordPress.
+There are two constants required in `wp-config.php` to help the Next.js work with WordPress.
 
 ## HEADLESS_FRONTEND_URL
 
