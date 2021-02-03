@@ -1,15 +1,14 @@
-# Table of Contents <!-- omit in toc -->
-- [Introduction](#introduction)
+# Introduction <!-- omit in toc -->
+
+The following steps will stand up a local install of Next.js.
+
+## Table of Contents <!-- omit in toc -->
 - [Dependencies](#dependencies)
 - [Install](#install)
 - [Setup ENV Variables](#setup-env-variables)
   - [Copy ENV file](#copy-env-file)
   - [Pull ENV Variables from Vercel](#pull-env-variables-from-vercel)
 - [Next Steps](#next-steps)
-
-## Introduction
-
-The following steps will stand up a local install of Next.js.
 
 ## Dependencies
 

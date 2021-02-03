@@ -1,11 +1,10 @@
-# Table of Contents <!-- omit in toc -->
-- [Introduction](#introduction)
-- [.env.sample](#envsample)
-- [List of ENV variables](#list-of-env-variables)
-
-## Introduction
+# Introduction <!-- omit in toc -->
 
 Next.js has robust support for ENV variables. ENV variables are for storing sensitive information like API credentials and global settings. ENV files should _not_ be checked into your git repositories. Learn more about ENV Variable support in [Next.js](https://nextjs.org/docs/basic-features/environment-variables).
+
+## Table of Contents <!-- omit in toc -->
+- [.env.sample](#envsample)
+- [List of ENV variables](#list-of-env-variables)
 
 ## .env.sample
 

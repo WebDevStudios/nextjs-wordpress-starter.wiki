@@ -1,16 +1,13 @@
-# Table of Contents <!-- omit in toc -->
-- [Introduction](#introduction)
+# Introduction <!-- omit in toc -->
+
+WebDevStudios fork of the official Next.js WordPress [example](https://github.com/vercel/next.js/tree/canary/examples/cms-wordpress). Used as a starter for headless WordPress projects.
+
+## Table of Contents <!-- omit in toc -->
 - [Why?](#why)
 - [How's this all work?](#hows-this-all-work)
 - [Next steps](#next-steps)
 
-## Introduction
-
-WebDevStudios fork of the official Next.js WordPress [example](https://github.com/vercel/next.js/tree/canary/examples/cms-wordpress). Used as a starter for headless WordPress projects.
-
 **This project is still in active development. Use at your own risk.**
-
-https://nextjs-wordpress-starter-staging.vercel.app/
 
 ## Why?
 

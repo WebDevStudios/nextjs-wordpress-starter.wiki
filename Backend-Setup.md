@@ -1,12 +1,11 @@
-# Table of Contents <!-- omit in toc -->
-- [Introduction](#introduction)
+# Introduction <!-- omit in toc -->
+
+The following steps will stand up a local install of WordPress.
+
+## Table of Contents <!-- omit in toc -->
 - [Dependencies](#dependencies)
 - [Install](#install)
 - [Enable Previews](#enable-previews)
-
-## Introduction
-
-The following steps will stand up a local install of WordPress.
 
 ## Dependencies
 

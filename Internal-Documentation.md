@@ -1,15 +1,15 @@
-# Table of Contents <!-- omit in toc -->
-- [Introduction](#introduction)
-- [WordPress Github Repo](#wordpress-github-repo)
-- [WP Engine](#wp-engine)
-- [Chromatic](#chromatic)
-- [Migrate DB Pro](#migrate-db-pro)
-- [Algolia](#algolia)
-- [Copy WP Engine Environments](#copy-wp-engine-environments)
-
-## Introduction
+# Introduction
 
 The following information pertains to internal tools and workflows required to maintain this Starter.
+
+## Table of Contents <!-- omit in toc -->
+- [Introduction](#introduction)
+  - [WordPress Github Repo](#wordpress-github-repo)
+  - [WP Engine](#wp-engine)
+  - [Chromatic](#chromatic)
+  - [Migrate DB Pro](#migrate-db-pro)
+  - [Algolia](#algolia)
+  - [Copy WP Engine Environments](#copy-wp-engine-environments)
 
 ## WordPress Github Repo
 

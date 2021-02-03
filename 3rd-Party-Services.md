@@ -1,13 +1,12 @@
-# Table of Contents <!-- omit in toc -->
-- [Introduction](#introduction)
-  - [Algolia](#algolia)
-  - [Chromatic](#chromatic)
-  - [Vercel](#vercel)
-  - [WP Engine](#wp-engine)
-
-## Introduction
+# Introduction <!-- omit in toc -->
 
 This starter uses a few 3rd party services. Learn more...
+
+## Table of Contents <!-- omit in toc -->
+- [Algolia](#algolia)
+- [Chromatic](#chromatic)
+- [Vercel](#vercel)
+- [WP Engine](#wp-engine)
 
 ### Algolia
 
