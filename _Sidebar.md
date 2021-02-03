@@ -72,6 +72,6 @@
     * Gravity Forms
     * WordPress SEO
 
-## WebDevStudios (Internal) Docs
+## Other Docs
 
-  *
+  * [Internal Documentation](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Internal-Documentation)
