@@ -44,8 +44,8 @@ The `MenuContext` object will contain data on all registered menus as nested obj
 
 ```JSON
 {
-  "primary_menu":[{...}],
-  "footer_menu":[{...}]
+  "primary_menu":[],
+  "footer_menu":[]
 }
 ```
 
@@ -81,7 +81,7 @@ Each menu will contain an array of menu items with a nested `children` array (if
 	  "path": "/contact",
 	},
   ],
-  "footer_menu":[{...}]
+  "footer_menu":[]
 }
 ```
 
