@@ -21,8 +21,8 @@
   - [Menus](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-menus)
   - [Previews](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/previews)
   - [Settings Page](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/settings-page)
-- Theme
-  - Folder structure
+- [Theme](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wordpress-theme)
+  - [Theme Functions](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wordpress-theme-functions)
 - Plugins
   - Manage plugins with Composer
   - Advanced Custom Fields
