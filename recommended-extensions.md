@@ -1,4 +1,4 @@
-# Recomended VSCode Extensions
+# Recommended VSCode Extensions
 
 These extensions will make your life easier.
 

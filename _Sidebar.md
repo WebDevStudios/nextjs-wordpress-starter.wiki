@@ -1,8 +1,8 @@
 # Next.js WordPress Starter
 
   * [Wiki Home](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki)
-  * [View Demo](https://nextjs-wordpress-starter-staging.vercel.app/)
-  * [Interested in contributing?](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/staging/.github/CONTRIBUTING.md)
+  * [View Demo](https://nextjs-wordpress-starter.vercel.app/)
+  * [Interested in contributing?](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/main/.github/CONTRIBUTING.md)
 
 ## Local Setup
 

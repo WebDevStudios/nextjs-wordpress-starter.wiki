@@ -44,7 +44,7 @@ ENV variables are like constants in `wp-config.php`. They're required in order f
 
 ### Copy ENV file
 
-Copy the [sample ENV file](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/staging/.env.sample), then modify it to match your credentials:
+Copy the [sample ENV file](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/main/.env.sample), then modify it to match your credentials:
 
 ```bash
 cp .env.sample .env
