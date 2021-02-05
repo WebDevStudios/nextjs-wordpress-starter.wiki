@@ -13,23 +13,17 @@
 
 ### WordPress as Headless CMS
 
-- Overview
+- Basics
   - [Creating Content](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/creating-content)
   - [Builds](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/builds)
-- [Comments](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/comments)
-- Content Blocks
-  - ACF Blocks
-  - Gutenberg Blocks
-  - Lazy Blocks
-- [Custom Post Types](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/custom-post-types)
-- [Menus](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-menus)
-- [Previews](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/previews)
-- Settings Page
+  - [Comments](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/comments)
+  - [Custom Post Types](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/custom-post-types)
+  - [Menus](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-menus)
+  - [Previews](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/previews)
+  - Settings Page
 - Theme
-  - Overview
   - Folder structure
 - Plugins
-  - Overview
   - Manage plugins with Composer
   - Advanced Custom Fields
   - Blocks Manager
