@@ -1,6 +1,6 @@
 # Introduction <!-- omit in toc -->
 
-Our starter for headless WordPress projects.
+Our starter for headless WordPress projects. This wiki is a work in progress...
 
 ## Table of Contents <!-- omit in toc -->
 - [Why?](#why)
