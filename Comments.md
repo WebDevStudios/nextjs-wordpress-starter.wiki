@@ -1,4 +1,4 @@
-# Comments
+# Introduction
 
 Another challenge with a JAMStack based frontend is comments. Often, developers turn to 3rd party integrations like Disqus.
 
