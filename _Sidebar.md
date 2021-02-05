@@ -20,7 +20,7 @@
   - [Custom Post Types](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/custom-post-types)
   - [Menus](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-menus)
   - [Previews](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/previews)
-  - Settings Page
+  - [Settings Page](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/settings-page)
 - Theme
   - Folder structure
 - Plugins
