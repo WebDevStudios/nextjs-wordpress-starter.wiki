@@ -1,74 +1,78 @@
 # Next.js WordPress Starter
 
-  * [Wiki Home](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki)
-  * [View Demo](https://nextjs-wordpress-starter.vercel.app/)
-  * [Interested in contributing?](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/main/.github/CONTRIBUTING.md)
+- [Wiki Home](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki)
+- [View Demo](https://nextjs-wordpress-starter.vercel.app/)
+- [Interested in contributing?](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/main/.github/CONTRIBUTING.md)
 
 ## Local Setup
 
-  * [Frontend (Next.js)](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Frontend-Setup)
-  * [Backend (WordPress)](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Backend-Setup)
+- [Frontend (Next.js)](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Frontend-Setup)
+- [Backend (WordPress)](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Backend-Setup)
 
 ## Learn
 
 ### WordPress as Headless CMS
-  * Overview
-    * Creating Content
-  * Comments
-  * Content Blocks
-    * ACF Blocks
-    * Gutenberg Blocks
-    * Lazy Blocks
-  * Custom Post Types
-  * Previews
-  * Settings Page
-  * Theme
-    * Overview
-    * Folder structure
-  * Plugins
-    * Overview
-    * Manage plugins with Composer
-    * Advanced Custom Fields
-    * Blocks Manager
-    * Gutenberg
-    * WP Search with Algolia
-    * WP GraphQL
-      * GraphQL ACF
-      * GraphQL Gravity Forms
-      * GraphQL Gutenberg
-      * GraphQL SEO
-      * GraphQL Tax Query
-    * WordPress SEO
-  * [wp-config.php](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-config)
+
+- Overview
+  - Creating Content
+- Comments
+- Content Blocks
+  - ACF Blocks
+  - Gutenberg Blocks
+  - Lazy Blocks
+- Custom Post Types
+- [Menus](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-menus)
+- Previews
+- Settings Page
+- Theme
+  - Overview
+  - Folder structure
+- Plugins
+  - Overview
+  - Manage plugins with Composer
+  - Advanced Custom Fields
+  - Blocks Manager
+  - Gutenberg
+  - WP Search with Algolia
+  - WP GraphQL
+    - GraphQL ACF
+    - GraphQL Gravity Forms
+    - GraphQL Gutenberg
+    - GraphQL SEO
+    - GraphQL Tax Query
+  - WordPress SEO
+- [wp-config.php](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-config)
 
 ## Frontend Development
-  * [Overview](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-overview)
-  * Coding Standards
-  * [ENV Variables](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables)
-  * Components
-    * [Overview](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-overview)
-    * [Block Handler](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-block-handler)
-    * [JS](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-js)
-    * [CSS Module](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-css-module)
-    * [Story](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-story)
-  * [Recommended Extensions](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/recommended-extensions)
+
+- [Overview](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-overview)
+- Coding Standards
+- [ENV Variables](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables)
+- Components
+  - [Overview](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-overview)
+  - [Block Handler](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-block-handler)
+  - [JS](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-js)
+  - [CSS Module](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-css-module)
+  - [Story](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-story)
+- [Recommended Extensions](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/recommended-extensions)
 
 ## Backend Development
-  * Overview
-    * Folder Structure
-    * Apollo Client
-  * WP GraphQL
-  * Dynamic
-    * 404 page
-    * Blog archive
-    * Homepage
-  * WordPress comments
-  * WordPress Plugins
-    * Advanced Custom Fields
-    * Algolia
-    * Gravity Forms
-    * WordPress SEO
+
+- Overview
+  - Folder Structure
+  - Apollo Client
+- WP GraphQL
+- Dynamic
+  - 404 page
+  - Blog archive
+  - Homepage
+- WordPress comments
+- WordPress Plugins
+  - Advanced Custom Fields
+  - Algolia
+  - Gravity Forms
+  - WordPress SEO
 
 ## Other Docs
 
-  * [Internal Documentation](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Internal-Documentation)
+- [Internal Documentation](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Internal-Documentation)
