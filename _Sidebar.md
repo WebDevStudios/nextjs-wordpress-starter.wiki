@@ -62,7 +62,7 @@
     * 404 page
     * Blog archive
     * Homepage
-  * WordPress comments
+  * [WordPress comments](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wordpress-comments)
   * WordPress Plugins
     * Advanced Custom Fields
     * Algolia
