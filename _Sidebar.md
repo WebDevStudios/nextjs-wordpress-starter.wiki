@@ -42,19 +42,16 @@
   * [wp-config.php](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-config)
 
 ## Frontend Development
-  * Overview
-    * Folder structure
-    * Coding Standards
-    * [ENV Variables](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables)
-    * TailwindCSS
-    * Storybook
-  * Atomic Design
-  * CSS Modules
-  * Content Blocks
-    * `blockJSON`
-    * Style Gutenberg block
-    * Style ACF Block
-    * Style Lazy Block
+  * [Overview](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-development/overview)
+  * Coding Standards
+  * [ENV Variables](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-development/env-variables)
+  * Components
+    * [Overview](https:/github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-development/component-overview)
+    * [Block Handler](https:/github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-development/component-block-handler)
+    * [JS](https:/github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-development/component-js)
+    * [CSS Module](https:/github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-development/component-css-module)
+    * [Story](https:/github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-development/component-story)
+  * [Recommended Extensions](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-development/recommended-extensions)
 
 ## Backend Development
   * Overview
