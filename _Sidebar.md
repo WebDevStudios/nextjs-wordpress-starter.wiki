@@ -70,7 +70,7 @@
 - WordPress Plugins
   - Advanced Custom Fields
   - Algolia
-  - Gravity Forms
+  - [Gravity Forms](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/gravity-forms)
   - WordPress SEO
 
 ## Other Docs
