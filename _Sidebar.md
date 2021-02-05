@@ -16,7 +16,7 @@
 - Overview
   - [Creating Content](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/creating-content)
   - [Builds](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/builds)
-- Comments
+- [Comments](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/comments)
 - Content Blocks
   - ACF Blocks
   - Gutenberg Blocks
