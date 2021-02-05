@@ -24,7 +24,7 @@
 - [Theme](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wordpress-theme)
   - [Theme Functions](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wordpress-theme-functions)
 - Plugins
-  - Manage plugins with Composer
+  - [Manage plugins with Composer](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/manage-plugins-with-composer)
   - Advanced Custom Fields
   - Blocks Manager
   - Gutenberg
