@@ -65,10 +65,13 @@ to the potential presence of a file upload field. The process works as follows:
 1. User submits the form which triggers the `onSubmit` handler in `GravityForm`.
 2. The component first fetches the Next.js endpoint at `/api/wp/getWPUrl` in order to
    get the URL of the original WordPress instance.
-3. The component translates the Formik output into a [`FormData`] object.
+3. The component translates the Formik output into a [FormData] object.
 4. The form is submitted as a `multipart/form-data` request to the Gravity Forms API.
 5. If there is an error, it is shown to the user using the `formFeedback` state variable.
 6. If the form was submitted successfully, the success message from Gravity Forms is
    shown. This can include rich HTML.
 
 [FormData]: https://developer.mozilla.org/en-US/docs/Web/API/FormData
+
+Ideally, this should just work. Check the [Backend Setup](#backend-setup) section first
+if issues arise.
