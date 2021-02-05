@@ -49,7 +49,7 @@
 - [Overview](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-overview)
 - Coding Standards
 - [ENV Variables](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables)
-- [Menus](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables)
+- [Menus](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/menus)
 - Components
   - [Overview](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-overview)
   - [Block Handler](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-block-handler)
