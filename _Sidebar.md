@@ -47,7 +47,7 @@
 ## Frontend Development
 
 - [Overview](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-overview)
-- Coding Standards
+- [Coding Standards](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/coding-standards)
 - [ENV Variables](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables)
 - [Menus](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/menus)
 - Components
