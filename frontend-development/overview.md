@@ -2,34 +2,8 @@
 
 ## First Steps
 
-Follow the steps in the README to get everything set up. Here is a quick overview of what needs to be done.
-
-1. **Clone the repo**
-
-    ```bash
-    git clone git@github.com:WebDevStudios/nextjs-wordpress-starter.git
-    ```
-
-2. **Install Dependencies**
-
-    ```bash
-    cd nextjs-wordpress-starter
-    ```
-
-    ```bash
-    yarn
-    ```
-
-3. [**Install ENV Variables**](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-development/env-variables)
-
-4. Import the Local `.zip` and configure `wp-config.php` by adding:
-
-    ```php
-    define('HEADLESS_FRONTEND_URL', 'http://localhost:3000/');
-    define('PREVIEW_SECRET_TOKEN', 'ANY_RANDOM_STRING');
-    ```
-
-5. Start the site in Local
+1. [Setup the Frontend](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Frontend-Setup)
+2. [Setup the Backend](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Backend-Setup)
 
 ## Available Commands
 
