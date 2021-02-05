@@ -42,15 +42,15 @@
   * [wp-config.php](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-config)
 
 ## Frontend Development
-  * [Overview](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/overview)
+  * [Overview](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-overview)
   * Coding Standards
   * [ENV Variables](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables)
   * Components
-    * [Overview](https:/github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-overview)
-    * [Block Handler](https:/github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-block-handler)
-    * [JS](https:/github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-js)
-    * [CSS Module](https:/github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-css-module)
-    * [Story](https:/github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-story)
+    * [Overview](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-overview)
+    * [Block Handler](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-block-handler)
+    * [JS](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-js)
+    * [CSS Module](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-css-module)
+    * [Story](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-story)
   * [Recommended Extensions](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/recommended-extensions)
 
 ## Backend Development
