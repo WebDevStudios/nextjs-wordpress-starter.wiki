@@ -35,10 +35,8 @@ Here are the files you'll find in each component directory:
 
 Learn more about each file:
 
-[JS](https:/github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-js)
+[JS](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-js)
 
-[CSS Module](https:/github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-css-module)
+[CSS Module](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-css-module)
 
-[Story](https:/github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-story)
-
-[Index](https:/github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-index)
+[Story](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/component-story)
