@@ -14,8 +14,8 @@
 ### WordPress as Headless CMS
 
 - Basics
-  - [Creating Content](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/creating-content)
   - [Builds](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/builds)
+  - [Creating Content](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/creating-content)
   - [Comments](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/comments)
   - [Custom Post Types](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/custom-post-types)
   - [Menus](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-menus)
