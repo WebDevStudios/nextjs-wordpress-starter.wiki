@@ -1,6 +1,6 @@
 # Introduction <!-- omit in toc -->
 
-WebDevStudios' fork of the official Next.js WordPress [example](https://github.com/vercel/next.js/tree/canary/examples/cms-wordpress). Used as a starter for headless WordPress projects. *This project is still in active development. Use at your own risk.*
+Our starter for headless WordPress projects.
 
 ## Table of Contents <!-- omit in toc -->
 - [Why?](#why)
@@ -24,7 +24,7 @@ The frontend (Next.js) talks to the backend (WordPress) via GraphQL.
 
 ## Getting Involved
 
-We ❤️ open-source and welcome [discussions](https://github.com/WebDevStudios/nextjs-wordpress-starter/discussions), feedback, [issues](https://github.com/WebDevStudios/nextjs-wordpress-starter/issues), and [pull requests](https://github.com/WebDevStudios/nextjs-wordpress-starter/pulls). Please see [CONTRIBUTING.md](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/staging/.github/CONTRIBUTING.md) to learn more.
+WebDevStudios is committed to open-source technologies and welcomes feedback via [Github Discussions](https://github.com/WebDevStudios/nextjs-wordpress-starter/discussions). We're also accepting contributions from the community. Learn how to [contribute to this project](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/main/.github/CONTRIBUTING.md).
 
 ## Next steps
 
