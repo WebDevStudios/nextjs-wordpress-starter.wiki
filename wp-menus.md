@@ -8,7 +8,7 @@ WordPress [Navigation Menus](https://developer.wordpress.org/themes/functionalit
 
 ## Registering Menus
 
-Register nav menus like you would in any other WordPress envrionment. Menu data and heirarchy will be access in NextJS using React [Context](https://reactjs.org/docs/context.html).
+Register nav menus like you would in any other WordPress envrionment. Menu items and heirarchy will be returned and accessed in NextJS using React [Context](https://reactjs.org/docs/context.html).
 
 ```php
 /**
