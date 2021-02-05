@@ -14,15 +14,15 @@
 ### WordPress as Headless CMS
 
 - Overview
-  - Creating Content
+  - [Creating Content](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/creating-content)
 - Comments
 - Content Blocks
   - ACF Blocks
   - Gutenberg Blocks
   - Lazy Blocks
-- Custom Post Types
+- [Custom Post Types](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/custom-post-types)
 - [Menus](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-menus)
-- Previews
+- [Previews](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/previews)
 - Settings Page
 - Theme
   - Overview
