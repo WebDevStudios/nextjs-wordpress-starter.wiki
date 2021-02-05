@@ -1,6 +1,6 @@
 # Block Handler Components
 
-These components take in Gutenberg block attributes, further process the date if necessary and pass them as props to the design system components. Block handler components should not be styled.
+These components take in Gutenberg block attributes, further process the data if necessary and pass them as props to the design system components. Block handler components should not be styled.
 
 ## Example
 
