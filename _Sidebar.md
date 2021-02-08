@@ -65,7 +65,7 @@
 - [WordPress comments](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wordpress-comments)
 - WordPress Plugins
   - Advanced Custom Fields
-  - Algolia
+  - [Algolia](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/algolia)
   - [Gravity Forms](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/gravity-forms)
   - WordPress SEO
 
