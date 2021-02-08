@@ -3,6 +3,10 @@
 This explains how to install and update the plugins for this starter with Composer.
 
 ## Table of Contents <!-- omit in toc -->
+- [The Basics](#the-basics)
+- [Semantic Versioning](#semantic-versioning)
+- [Updating plugins](#updating-plugins)
+- [Installing plugins](#installing-plugins)
 
 ## The Basics
 
