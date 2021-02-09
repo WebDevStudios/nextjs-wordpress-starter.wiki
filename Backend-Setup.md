@@ -36,6 +36,8 @@ This will bring in all the WordPress plugins needed to make WordPress work as a 
 cd wp-content && composer install
 ```
 
+Learn more about [working with Composer](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/manage-plugins-with-composer).
+
 **Step 4: Configure `wp-config.php`**
 
 The follow constants needs to be in `wp-config.php`:
@@ -45,7 +47,7 @@ define('HEADLESS_FRONTEND_URL', 'http://localhost:3000/');
 define('PREVIEW_SECRET_TOKEN', 'ANY_RANDOM_STRING');
 ```
 
-Learn more about setting up [wp-config.php](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-config)
+Learn more about setting up [wp-config.php](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-config).
 
 ## Enable Previews
 
