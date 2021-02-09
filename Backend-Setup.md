@@ -20,7 +20,7 @@ Before you get started, make sure you have the following dependencies installed 
 
 Using Local's user interface, follow the instructions to create a new WordPress install.
 
-**Step 2: Clone the repo**
+**Step 2: Clone the [Next.js WordPress repo](https://github.com/WebDevStudios/nextjs-starter-wordpress)**
 
 You'll need to change directories into your new WordPress install, remove `wp-content`, and clone the repo.
 
