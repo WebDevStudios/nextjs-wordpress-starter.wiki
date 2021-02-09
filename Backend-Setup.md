@@ -9,21 +9,34 @@ The following steps will stand up a local install of WordPress.
 
 ## Dependencies
 
-Before you get started, make sure you have the following dependency installed on your computer:
+Before you get started, make sure you have the following dependencies installed on your computer:
 
 - [Local WP](https://localwp.com/)
+- [Composer](https://getcomposer.org/)
 
 ## Install
 
-**Step 1: Download the Local WP export**
+**Step 1: Create a new site in Local**
 
-- [nextjs-wp.zip (187MB)](https://drive.google.com/file/d/1Itihp6_XZ6r7QoJUPwkHUuVbPtXNomzL/view?usp=sharing)
+Using Local's user interface, follow the instructions to create a new WordPress install.
 
-**Step 2: Import the .zip**
+**Step 2: Clone the repo**
 
-- https://localwp.com/help-docs/getting-started/how-to-import-a-wordpress-site-into-local/
+You'll need to change directories into your new WordPress install, remove `wp-content`, and clone the repo.
 
-**Step 3: Configure `wp-config.php`**
+```bash
+rm -rf wp-content && git@github.com:WebDevStudios/nextjs-starter-wordpress.git wp-content
+```
+
+**Step 3: Install dependencies with Composer**
+
+This will bring in all the WordPress plugins needed to make WordPress work as a headless CMS.
+
+```bash
+cd wp-content && composer install
+```
+
+**Step 4: Configure `wp-config.php`**
 
 The follow constants needs to be in `wp-config.php`:
 
@@ -33,8 +46,6 @@ define('PREVIEW_SECRET_TOKEN', 'ANY_RANDOM_STRING');
 ```
 
 Learn more about setting up [wp-config.php](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-config)
-
-**Step 4: Start the `nextjs-wp` site**
 
 ## Enable Previews
 
