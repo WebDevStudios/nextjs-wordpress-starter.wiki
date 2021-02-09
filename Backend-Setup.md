@@ -25,7 +25,7 @@ Using Local's user interface, follow the instructions to create a new WordPress 
 You'll need to change directories into your new WordPress install, remove `wp-content`, and clone the repo.
 
 ```bash
-rm -rf wp-content && git@github.com:WebDevStudios/nextjs-starter-wordpress.git wp-content
+rm -rf wp-content && git clone git@github.com:WebDevStudios/nextjs-starter-wordpress.git wp-content
 ```
 
 **Step 3: Install dependencies with Composer**
