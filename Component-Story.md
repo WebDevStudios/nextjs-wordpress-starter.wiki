@@ -1,6 +1,6 @@
 # Component Story
 
-[Storybook](https://storybook.js.org/docs/react/get-started/introduction) makes it easy to develop and test components in isolation. Run storybook locally with `yarn storybook`. Storybook will look through component directories for `.mdx` stories and runs by default on `:6006`.
+[Storybook](https://storybook.js.org/docs/react/get-started/introduction) makes it easy to develop and test components in isolation. Run storybook locally with `npm run storybook`. Storybook will look through component directories for `.mdx` stories and runs by default on `:6006`.
 
 [Storybook MDX Docs](https://storybook.js.org/docs/react/api/mdx).
 
