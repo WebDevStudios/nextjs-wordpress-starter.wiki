@@ -1,6 +1,6 @@
 # Component Story
 
-[Storybook](https://storybook.js.org/docs/react/get-started/introduction) makes it easy to develop and test components in isolation. Run storybook locally with `yarn storybook`. Storybook will look through component directories for `.mdx` stories and runs by default on `:6006`.
+[Storybook](https://storybook.js.org/docs/react/get-started/introduction) makes it easy to develop and test components in isolation. Run storybook locally with `npm run storybook`. Storybook will look through component directories for `.mdx` stories and runs by default on `:6006`.
 
 [Storybook MDX Docs](https://storybook.js.org/docs/react/api/mdx).
 
@@ -18,7 +18,7 @@ Use this to display media and text in a 50/50 layout.
 
 <Canvas>
   <Story name="Component">
-    <MediaText 
+    <MediaText
       title="New Designs"
       body="Our amazing new design is here! Get it while it's hot, it won't be hot for long... uh oh, already cooling."
       image={{

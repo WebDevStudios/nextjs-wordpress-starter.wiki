@@ -14,8 +14,8 @@ The following steps will stand up a local install of Next.js.
 
 Before you get started, make sure you have the following dependencies installed on your computer:
 
-- [Node 12](https://nodejs.org/en/)
-- [Yarn](https://yarnpkg.com/) or [NPM 6](https://nodejs.org/en/)
+- [Node 14](https://nodejs.org/en/)
+- [NPM 7](https://nodejs.org/en/)
 - [Vercel CLI](https://vercel.com/download)
 
 ## Install
@@ -35,7 +35,7 @@ cd nextjs-wordpress-starter
 **Step 3: Install dependencies**
 
 ```bash
-yarn
+npm i
 ```
 
 ## Setup ENV Variables

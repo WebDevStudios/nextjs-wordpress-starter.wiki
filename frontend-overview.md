@@ -7,20 +7,20 @@
 
 ## Available Commands
 
-```bash
-yarn dev
-```
-
-* Run the frontend for development. Make sure the WordPress site is running in Local first.
+Run the frontend for development. Make sure the WordPress site is running in Local first.
 
 ```bash
-yarn storybook
+npm run dev
 ```
 
-* Run storybook to test your components.
+Run storybook to test your components.
 
 ```bash
-yarn lint
+npm run storybook
 ```
 
-* Format code with prettier, lint your js with `eslint`, lint CSS Modules with `stylelint`.
+Format code with Prettier, lint your js with `eslint`, lint CSS Modules with `stylelint`.
+
+```bash
+npm run lint
+```
