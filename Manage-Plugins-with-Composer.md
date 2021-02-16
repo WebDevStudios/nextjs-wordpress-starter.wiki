@@ -12,6 +12,10 @@ This explains how to install and update the plugins for this starter with Compos
 
 [Full Composer documentation][cmp-docs] is on their website.
 
+**NOTICE: There are two composer files that are part of this starter**: `composer.json` and `composer-public.json`. The default `composer.json` file references commercial plugins (ACF Pro, GravityForms, Yoast Premium) that only WDS employees have access to. To use the "public" composer file uses free plugins, prefix ALL composer commands with `COMPOSER=composer-public.json`
+
+Example: `COMPOSER=composer-public.json composer install`
+
 [cmp-docs]: https://getcomposer.org/doc/01-basic-usage.md
 
 Once you've pulled down the repo into your `wp-content` folder, navigate there
