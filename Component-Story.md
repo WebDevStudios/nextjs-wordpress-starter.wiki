@@ -18,7 +18,7 @@ Use this to display media and text in a 50/50 layout.
 
 <Canvas>
   <Story name="Component">
-    <MediaText 
+    <MediaText
       title="New Designs"
       body="Our amazing new design is here! Get it while it's hot, it won't be hot for long... uh oh, already cooling."
       image={{

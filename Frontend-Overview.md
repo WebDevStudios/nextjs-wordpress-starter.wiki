@@ -7,20 +7,20 @@
 
 ## Available Commands
 
+Run the frontend for development. Make sure the WordPress site is running in Local first.
+
 ```bash
 npm run dev
 ```
 
-* Run the frontend for development. Make sure the WordPress site is running in Local first.
+Run storybook to test your components.
 
 ```bash
 npm run storybook
 ```
 
-* Run storybook to test your components.
+Format code with Prettier, lint your js with `eslint`, lint CSS Modules with `stylelint`.
 
 ```bash
 npm run lint
 ```
-
-* Format code with prettier, lint your js with `eslint`, lint CSS Modules with `stylelint`.
