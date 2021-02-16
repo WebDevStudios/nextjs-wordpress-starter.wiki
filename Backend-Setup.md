@@ -33,8 +33,22 @@ rm -rf wp-content && git clone git@github.com:WebDevStudios/nextjs-starter-wordp
 This will bring in all the WordPress plugins needed to make WordPress work as a headless CMS.
 
 ```bash
-cd wp-content && composer install
+cd wp-content
 ```
+
+Because WDS relies heavy on commercial plugins like ACF Pro and Gravity Forms, we have split the installation in two, one for WDS:
+
+```bash
+composer install
+```
+
+And one for the general public:
+
+```bash
+COMPOSER=composer-public.json composer install
+```
+
+Members of the public can use all normal composer commands, but they all must be prefixed with `COMPOSER=composer-public.json`. Functionality for ACF and GravityForms will be reduced or absent.
 
 Learn more about [working with Composer](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/manage-plugins-with-composer).
 
