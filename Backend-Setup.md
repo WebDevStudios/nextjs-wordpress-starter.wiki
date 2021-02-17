@@ -36,7 +36,7 @@ You will also need the following premium WordPress plugins:
 
 ### Step 1: Create a new site in Local
 
-Using Local's user interface, follow the instructions to create a new WordPress install.
+Using [Local's user interface](https://localwp.com/), follow the instructions to create a new WordPress install.
 
 ![screenshot](https://dl.dropbox.com/s/1hkfo6ncdlepf82/Screen%20Shot%202021-02-17%20at%2015.10.42.png?dl=0)
 
