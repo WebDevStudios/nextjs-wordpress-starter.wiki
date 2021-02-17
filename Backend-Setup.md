@@ -68,6 +68,10 @@ Members of the public can use all normal composer commands, but they all must be
 
 Learn more about [working with Composer](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/manage-plugins-with-composer).
 
+Finally, activate all the plugins:
+
+![screenshot](https://dl.dropbox.com/s/unljbimz3xj9oh6/Screen%20Shot%202021-02-17%20at%2010.46.28.png?dl=0)
+
 ### Step 4: Configure `wp-config.php`
 
 The follow constant needs to be in `wp-config.php`:
