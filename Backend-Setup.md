@@ -11,9 +11,9 @@ The following steps will stand up a local install of WordPress.
   - [Step 4: Configure `wp-config.php`](#step-4-configure-wp-configphp)
   - [Step 5: Activate the WDS Headless theme](#step-5-activate-the-wds-headless-theme)
   - [Step 6: Create Pages](#step-6-create-pages)
-  - [Step 6: Set Page Options](#step-6-set-page-options)
-  - [Step 7: Set Permalinks](#step-7-set-permalinks)
-  - [Step 8: Set Menus](#step-8-set-menus)
+  - [Step 7: Set Page Options](#step-7-set-page-options)
+  - [Step 8: Set Permalinks](#step-8-set-permalinks)
+  - [Step 9: Set Menus](#step-9-set-menus)
 - [Setup WP Search with Algolia](#setup-wp-search-with-algolia)
 - [Setup Gravity Forms](#setup-gravity-forms)
 - [Enable Previews](#enable-previews)
@@ -99,7 +99,7 @@ You will need to create three pages:
 2. Blog
 3. 404
 
-### Step 6: Set Page Options
+### Step 7: Set Page Options
 
 Set static pages:
 
@@ -117,7 +117,7 @@ You should now see your Homepage, Blog, and 404 page like so:
 
 ![screenshot](https://dl.dropbox.com/s/gm2b7lyxmuwtkq6/Screen%20Shot%202021-02-17%20at%2009.33.09.png?dl=0)
 
-### Step 7: Set Permalinks
+### Step 8: Set Permalinks
 
 `Settings --> Permalinks --> Custom Structure`
 
@@ -125,7 +125,7 @@ The custom structure needs to be: `/blog/%postname%/`
 
 ![screenshot](https://dl.dropbox.com/s/y2q2bm5fsnx4724/Screen%20Shot%202021-02-17%20at%2009.23.05.png?dl=0)
 
-### Step 8: Set Menus
+### Step 9: Set Menus
 
 You'll need to create at least one menu, `Primary`. Additionally, you can create a Mobile and Footer menu.
 

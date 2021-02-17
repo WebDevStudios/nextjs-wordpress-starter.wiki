@@ -29,4 +29,4 @@ WebDevStudios is committed to open-source technologies and welcomes feedback via
 
 ## Next steps
 
-Head on over to the [Frontend Setup](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Frontend-Setup) doc to get started!
+Head on over to the [Backend Setup](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Backend-Setup) doc to get started!
