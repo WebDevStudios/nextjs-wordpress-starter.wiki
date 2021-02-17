@@ -53,4 +53,4 @@ Now Next.js has what it needs to talk to 3rd party services. Learn more about th
 
 ## Next Steps
 
-Head over the [Backend Setup](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Backend-Setup) docs to continue on with the project setup.
+Now that you have a working local. Head over the [Frontend Development Overview](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-overview) to start developing with the Next.js WordPress Starter.

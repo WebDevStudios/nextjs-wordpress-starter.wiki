@@ -6,8 +6,8 @@
 
 ## Local Setup
 
-- [Frontend (Next.js)](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Frontend-Setup)
 - [Backend (WordPress)](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Backend-Setup)
+- [Frontend (Next.js)](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Frontend-Setup)
 
 ## Frontend Development
 

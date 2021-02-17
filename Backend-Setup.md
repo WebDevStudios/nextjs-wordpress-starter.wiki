@@ -166,4 +166,4 @@ WORDPRESS_PREVIEW_SECRET="ANY_RANDOM_STRING"
 
 ## Next Steps
 
-Now that WordPress is ready, head on over to [Frontend Development](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-overview) to continue.
+Now that WordPress is ready, head on over and set up the [Frontend](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Frontend-Setup) to continue.
