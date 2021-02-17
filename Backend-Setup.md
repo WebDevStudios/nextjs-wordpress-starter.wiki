@@ -100,8 +100,6 @@ You will need to create three pages:
 
 ### Step 6: Set Page Options
 
-![screenshot](https://dl.dropbox.com/s/gm2b7lyxmuwtkq6/Screen%20Shot%202021-02-17%20at%2009.33.09.png?dl=0)
-
 Set static pages:
 
 `Settings --> Reading --> "Your homepage displays"`
@@ -113,6 +111,10 @@ Set the custom 404 page:
 `Additional Settings --> Custom Pages --> 404 Error Page`
 
 ![screenshot](https://dl.dropbox.com/s/jvo0go66j2pqgp1/Screen%20Shot%202021-02-17%20at%2009.21.20.png?dl=0)
+
+You should now see your Homepage, Blog, and 404 page like so:
+
+![screenshot](https://dl.dropbox.com/s/gm2b7lyxmuwtkq6/Screen%20Shot%202021-02-17%20at%2009.33.09.png?dl=0)
 
 ### Step 7: Set Permalinks
 
