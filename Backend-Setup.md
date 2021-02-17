@@ -5,6 +5,15 @@ The following steps will stand up a local install of WordPress.
 ## Table of Contents <!-- omit in toc -->
 - [Dependencies](#dependencies)
 - [Setup WordPress](#setup-wordpress)
+  - [Step 1: Create a new site in Local](#step-1-create-a-new-site-in-local)
+  - [Step 2: Clone the Next.js WordPress repo](#step-2-clone-the-nextjs-wordpress-repo)
+  - [Step 3: Install dependencies with Composer](#step-3-install-dependencies-with-composer)
+  - [Step 4: Configure `wp-config.php`](#step-4-configure-wp-configphp)
+  - [Step 5: Activate the WDS Headless theme](#step-5-activate-the-wds-headless-theme)
+  - [Step 6: Create Pages](#step-6-create-pages)
+  - [Step 6: Set Page Options](#step-6-set-page-options)
+  - [Step 7: Set Permalinks](#step-7-set-permalinks)
+  - [Step 8: Set Menus](#step-8-set-menus)
 - [Setup WP Search with Algolia](#setup-wp-search-with-algolia)
 - [Setup Gravity Forms](#setup-gravity-forms)
 - [Enable Previews](#enable-previews)
@@ -23,11 +32,11 @@ You will also need the following premium WordPress plugins:
 
 ## Setup WordPress
 
-**Step 1: Create a new site in Local**
+### Step 1: Create a new site in Local
 
 Using Local's user interface, follow the instructions to create a new WordPress install.
 
-**Step 2: Clone the [Next.js WordPress repo](https://github.com/WebDevStudios/nextjs-starter-wordpress)**
+###  Step 2: Clone the [Next.js WordPress repo](https://github.com/WebDevStudios/nextjs-starter-wordpress)
 
 You'll need to change directories into your new WordPress install, remove `wp-content`, and clone the repo.
 
@@ -35,7 +44,7 @@ You'll need to change directories into your new WordPress install, remove `wp-co
 rm -rf wp-content && git clone git@github.com:WebDevStudios/nextjs-starter-wordpress.git wp-content
 ```
 
-**Step 3: Install dependencies with Composer**
+### Step 3: Install dependencies with Composer
 
 This will bring in all the WordPress plugins needed to make WordPress work as a headless CMS.
 
@@ -59,7 +68,7 @@ Members of the public can use all normal composer commands, but they all must be
 
 Learn more about [working with Composer](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/manage-plugins-with-composer).
 
-**Step 4: Configure `wp-config.php`**
+### Step 4: Configure `wp-config.php`
 
 The follow constant needs to be in `wp-config.php`:
 
@@ -69,13 +78,13 @@ define('HEADLESS_FRONTEND_URL', 'http://localhost:3000/');
 
 Learn more about setting up [wp-config.php](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-config).
 
-**Step 5: Activate the WDS Headless theme**
+### Step 5: Activate the WDS Headless theme
 
 `Appearance --> Themes --> WDS Headless --> Activate`
 
 ![screenshot](https://dl.dropbox.com/s/9byck2fdehyhf3e/Screen%20Shot%202021-02-17%20at%2009.32.35.png?dl=0)
 
-**Step 6: Create Pages**
+### Step 6: Create Pages
 
 You will need to create three pages:
 
@@ -85,7 +94,7 @@ You will need to create three pages:
 2. Blog
 3. 404
 
-**Step 6: Set Page Options**
+### Step 6: Set Page Options
 
 ![screenshot](https://dl.dropbox.com/s/gm2b7lyxmuwtkq6/Screen%20Shot%202021-02-17%20at%2009.33.09.png?dl=0)
 
@@ -101,7 +110,7 @@ Set the custom 404 page:
 
 ![screenshot](https://dl.dropbox.com/s/jvo0go66j2pqgp1/Screen%20Shot%202021-02-17%20at%2009.21.20.png?dl=0)
 
-**Step 7: Set Permalinks**
+### Step 7: Set Permalinks
 
 `Settings --> Permalinks --> Custom Structure`
 
@@ -109,7 +118,7 @@ The custom structure needs to be: `/blog/%postname%/`
 
 ![screenshot](https://dl.dropbox.com/s/y2q2bm5fsnx4724/Screen%20Shot%202021-02-17%20at%2009.23.05.png?dl=0)
 
-**Step 8: Set Menus**
+### Step 8: Set Menus
 
 You'll need to create at least one menu, `Primary`. Additionally, you can create a Mobile and Footer menu.
 
