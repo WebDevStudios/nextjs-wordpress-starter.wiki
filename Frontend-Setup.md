@@ -6,7 +6,7 @@ The following steps will stand up a local install of Next.js.
 - [Dependencies](#dependencies)
 - [Install](#install)
 - [Setup ENV Variables](#setup-env-variables)
-  - [Copy ENV file](#copy-env-file)
+- [Start the development server](#start-the-development-server)
 - [Next Steps](#next-steps)
 
 ## Dependencies
@@ -40,8 +40,6 @@ npm i
 
 ENV variables are like constants in `wp-config.php`. They're required in order for authentication and 3rd party services to work.
 
-### Copy ENV file
-
 Copy the [sample ENV file](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/main/.env.sample), then modify it to match your credentials:
 
 ```bash
@@ -49,6 +47,19 @@ cp .env.sample .env
 ```
 
 Learn more about the [ENV Variables](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables)
+
+## Start the development server
+
+You can kick-off a development server by running:
+
+```bash
+npm run dev
+```
+![screenshot](https://dl.dropbox.com/s/ihtvp3oh84xrxix/Screen%20Shot%202021-02-17%20at%2015.27.15.png?dl=0)
+
+It'll take a few seconds to compile, and then you can view the frontend at http://localhost:3000
+
+![screenshot](https://dl.dropbox.com/s/pa3ru8gv6pama8y/Screen%20Shot%202021-02-17%20at%2015.26.30.png?dl=0)
 
 ## Next Steps
 
