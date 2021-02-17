@@ -15,7 +15,6 @@ Before you get started, make sure you have the following dependencies installed 
 
 - [Node 14](https://nodejs.org/en/)
 - [NPM 7](https://nodejs.org/en/)
-- [Vercel CLI](https://vercel.com/download)
 
 ## Install
 
@@ -39,7 +38,7 @@ npm i
 
 ## Setup ENV Variables
 
-ENV variables are like constants in `wp-config.php`. They're required in order for authentication and 3rd party services to work. **There are two possible ways to set them up!**
+ENV variables are like constants in `wp-config.php`. They're required in order for authentication and 3rd party services to work.
 
 ### Copy ENV file
 
@@ -49,8 +48,8 @@ Copy the [sample ENV file](https://github.com/WebDevStudios/nextjs-wordpress-sta
 cp .env.sample .env
 ```
 
-Now Next.js has what it needs to talk to 3rd party services. Learn more about the [ENV Variables](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables)
+Learn more about the [ENV Variables](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables)
 
 ## Next Steps
 
-Now that you have a working local. Head over the [Frontend Development Overview](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-overview) to start developing with the Next.js WordPress Starter.
+Now that you have a working local, head over the [Frontend Development Overview](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-overview) docs to get start developing with the Next.js WordPress Starter.
