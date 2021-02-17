@@ -14,6 +14,7 @@ The following steps will stand up a local install of WordPress.
   - [Step 7: Set Page Options](#step-7-set-page-options)
   - [Step 8: Set Permalinks](#step-8-set-permalinks)
   - [Step 9: Set Menus](#step-9-set-menus)
+- [Setup Application Password](#setup-application-password)
 - [Setup WP Search with Algolia](#setup-wp-search-with-algolia)
 - [Setup Gravity Forms](#setup-gravity-forms)
 - [Enable Previews](#enable-previews)
@@ -138,13 +139,41 @@ You'll need to create at least one menu, `Primary`. Additionally, you can create
 
 ![screenshot](https://dl.dropbox.com/s/pbovmfi66tkeyn8/Screen%20Shot%202021-02-17%20at%2009.24.14.png?dl=0)
 
+## Setup Application Password
+
+The frontend will need to authenticate with WordPress for some things, luckily, we can use the new [Application Passwords](https://make.wordpress.org/core/2020/11/05/application-passwords-integration-guide/) that come with WordPress 5.6+
+
+1. `Users --> Profile --> Scroll to the bottom`
+2. Enter a name, e.g, `nextjs-wordpress-starter`
+3. Click --> Add New Application Password
+
+Copy and paste this into a safe location. You will need to add to the `.env` file for the frontend. [Read more](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables).
+
+![screenshot](https://dl.dropbox.com/s/8lwi51hv9n0hxpe/Screen%20Shot%202021-02-17%20at%2015.05.56.png?dl=0)
+
 ## Setup WP Search with Algolia
 
-- Coming soon.
+Before you can complete this step, you need to sign-up for a free account at [Algolia.com](https://www.algolia.com/).
+
+After you sign up for an account, create a new "app" and then click on "API Keys".
+
+![screenshot](https://dl.dropbox.com/s/kgpbybafpip3e20/Screen%20Shot%202021-02-17%20at%2014.58.22.png?dl=0)
+
+Copy your API keys into the WP Search w/ Algolia Settings Page:
+
+`Algolia Search --> Settings`
+
+![screenshot](https://dl.dropbox.com/s/s572bifcpasmp8m/Screen%20Shot%202021-02-17%20at%2014.55.03.png?dl=0)
+
+You can name the `Index name prefix` whatever you'd like.
 
 ## Setup Gravity Forms
 
-- Coming soon.
+You need to enable the Gravity Forms REST-API:
+
+`Forms --> Settings --> REST API --> Check "Enabled"`
+
+![screenshot](https://dl.dropbox.com/s/j358aux9lbm10du/Screen%20Shot%202021-02-17%20at%2015.02.25.png?dl=0)
 
 ## Enable Previews
 
