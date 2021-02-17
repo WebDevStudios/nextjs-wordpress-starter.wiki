@@ -73,6 +73,8 @@ Learn more about setting up [wp-config.php](https://github.com/WebDevStudios/nex
 
 `Appearance --> Themes --> WDS Headless --> Activate`
 
+![screenshot](https://dl.dropbox.com/s/9byck2fdehyhf3e/Screen%20Shot%202021-02-17%20at%2009.32.35.png?dl=0)
+
 **Step 6: Create Pages**
 
 You will need to create three pages:
@@ -84,6 +86,8 @@ You will need to create three pages:
 3. 404
 
 **Step 6: Set Page Options**
+
+![screenshot](https://dl.dropbox.com/s/gm2b7lyxmuwtkq6/Screen%20Shot%202021-02-17%20at%2009.33.09.png?dl=0)
 
 Set static pages:
 
