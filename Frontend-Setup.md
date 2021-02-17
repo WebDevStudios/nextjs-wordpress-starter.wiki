@@ -6,7 +6,7 @@ The following steps will stand up a local install of Next.js.
 - [Dependencies](#dependencies)
 - [Install](#install)
 - [Setup ENV Variables](#setup-env-variables)
-- [Start the development server](#start-the-development-server)
+- [Start the Development Server](#start-the-development-server)
 - [Next Steps](#next-steps)
 
 ## Dependencies
@@ -48,7 +48,7 @@ cp .env.sample .env
 
 Learn more about the [ENV Variables](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables)
 
-## Start the development server
+## Start the Development Server
 
 You can kick-off a development server by running:
 
