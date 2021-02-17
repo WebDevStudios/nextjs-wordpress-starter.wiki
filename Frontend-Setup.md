@@ -38,7 +38,7 @@ npm i
 
 ## Setup ENV Variables
 
-ENV variables are like constants in `wp-config.php`. They're required in order for authentication and 3rd party services to work.
+ENV variables are like constants in `wp-config.php`. They're required in order for things like authentication with WordPress and other 3rd party services.
 
 Copy the [sample ENV file](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/main/.env.sample), then modify it to match your credentials:
 
