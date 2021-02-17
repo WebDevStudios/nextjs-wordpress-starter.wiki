@@ -16,6 +16,7 @@ The following steps will stand up a local install of WordPress.
   - [Step 9: Set Menus](#step-9-set-menus)
 - [Setup Application Password](#setup-application-password)
 - [Setup WP Search with Algolia](#setup-wp-search-with-algolia)
+  - [Push Content to Algolia](#push-content-to-algolia)
 - [Setup Gravity Forms](#setup-gravity-forms)
 - [Enable Previews](#enable-previews)
 - [Next Steps](#next-steps)
@@ -168,6 +169,13 @@ Copy your API keys into the WP Search w/ Algolia Settings Page:
 ![screenshot](https://dl.dropbox.com/s/s572bifcpasmp8m/Screen%20Shot%202021-02-17%20at%2014.55.03.png?dl=0)
 
 You can name the `Index name prefix` whatever you'd like.
+
+### Push Content to Algolia
+
+1. Navigate to `Algolia Search --> Search Page`
+2. Click the blue button to "Re-index search page records"
+
+![screenshot](https://dl.dropbox.com/s/gpirmrtnuzfsf0m/Screen%20Shot%202021-02-17%20at%2015.15.26.png?dl=0)
 
 ## Setup Gravity Forms
 
