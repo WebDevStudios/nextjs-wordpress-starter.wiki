@@ -139,7 +139,11 @@ You'll need to create at least one menu, `Primary`. Additionally, you can create
 
 ## Setup WP Search with Algolia
 
+- Coming soon.
+
 ## Setup Gravity Forms
+
+- Coming soon.
 
 ## Enable Previews
 
