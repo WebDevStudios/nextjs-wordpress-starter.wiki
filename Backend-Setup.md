@@ -17,6 +17,7 @@ The following steps will stand up a local install of WordPress.
 - [Setup WP Search with Algolia](#setup-wp-search-with-algolia)
 - [Setup Gravity Forms](#setup-gravity-forms)
 - [Enable Previews](#enable-previews)
+- [Next Steps](#next-steps)
 
 ## Dependencies
 
@@ -162,3 +163,7 @@ Next.js:
 // .env
 WORDPRESS_PREVIEW_SECRET="ANY_RANDOM_STRING"
 ```
+
+## Next Steps
+
+Now that WordPress is ready, head on over to [Frontend Development](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/frontend-overview) to continue.
