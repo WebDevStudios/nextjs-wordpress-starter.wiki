@@ -4,7 +4,9 @@ The following steps will stand up a local install of WordPress.
 
 ## Table of Contents <!-- omit in toc -->
 - [Dependencies](#dependencies)
-- [Install](#install)
+- [Setup WordPress](#setup-wordpress)
+- [Setup WP Search with Algolia](#setup-wp-search-with-algolia)
+- [Setup Gravity Forms](#setup-gravity-forms)
 - [Enable Previews](#enable-previews)
 
 ## Dependencies
@@ -14,7 +16,12 @@ Before you get started, make sure you have the following dependencies installed 
 - [Local WP](https://localwp.com/)
 - [Composer](https://getcomposer.org/)
 
-## Install
+You will also need the following premium WordPress plugins:
+
+- [Advanced Custom Fields Pro](https://www.advancedcustomfields.com/pro/)
+- [Gravity Forms](https://www.gravityforms.com/)
+
+## Setup WordPress
 
 **Step 1: Create a new site in Local**
 
@@ -54,17 +61,81 @@ Learn more about [working with Composer](https://github.com/WebDevStudios/nextjs
 
 **Step 4: Configure `wp-config.php`**
 
-The follow constants needs to be in `wp-config.php`:
+The follow constant needs to be in `wp-config.php`:
 
 ```php
 define('HEADLESS_FRONTEND_URL', 'http://localhost:3000/');
-define('PREVIEW_SECRET_TOKEN', 'ANY_RANDOM_STRING');
 ```
 
 Learn more about setting up [wp-config.php](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-config).
 
+**Step 5: Activate the WDS Headless theme**
+
+`Appearance --> Themes --> WDS Headless --> Activate`
+
+**Step 6: Create Pages**
+
+You will need to create three pages:
+
+`Pages --> Add New`
+
+1. Homepage
+2. Blog
+3. 404
+
+**Step 6: Set Page Options**
+
+Set static pages:
+
+`Settings --> Reading --> "Your homepage displays"`
+
+![screenshot](https://dl.dropbox.com/s/6oh0gooklogvkon/Screen%20Shot%202021-02-17%20at%2009.19.27.png?dl=0)
+
+Set the custom 404 page:
+
+`Additional Settings --> Custom Pages --> 404 Error Page`
+
+![screenshot](https://dl.dropbox.com/s/jvo0go66j2pqgp1/Screen%20Shot%202021-02-17%20at%2009.21.20.png?dl=0)
+
+**Step 7: Set Permalinks**
+
+`Settings --> Permalinks --> Custom Structure`
+
+The custom structure needs to be: `/blog/%postname%/`
+
+![screenshot](https://dl.dropbox.com/s/y2q2bm5fsnx4724/Screen%20Shot%202021-02-17%20at%2009.23.05.png?dl=0)
+
+**Step 8: Set Menus**
+
+You'll need to create at least one menu, `Primary`. Additionally, you can create a Mobile and Footer menu.
+
+`Appearance --> Menus`
+
+1. Menu Name: `Primary`
+2. Display location: `Header Menu`
+3. Click "Save Menu"
+4. Add menu items as needed
+
+![screenshot](https://dl.dropbox.com/s/pbovmfi66tkeyn8/Screen%20Shot%202021-02-17%20at%2009.24.14.png?dl=0)
+
+## Setup WP Search with Algolia
+
+## Setup Gravity Forms
+
 ## Enable Previews
 
-To enable previews, you'll need both a `PREVIEW_SECRET_TOKEN` constant in `wp-config.php` and `WORDPRESS_PREVIEW_SECRET` ENV variable in `.env`.
+To enable previews, you'll need both a `PREVIEW_SECRET_TOKEN` constant in `wp-config.php` and `WORDPRESS_PREVIEW_SECRET` ENV variable in the frontend `.env` file.
 
-The token can be any random string as long as they match.
+**The token can be any random string as long as they match in both locations!**
+
+WordPress:
+```php
+// wp-config.php
+define('PREVIEW_SECRET_TOKEN', 'ANY_RANDOM_STRING');
+```
+
+Next.js:
+```js
+// .env
+WORDPRESS_PREVIEW_SECRET="ANY_RANDOM_STRING"
+```
