@@ -13,38 +13,23 @@ This project contains a sample .env file. It's recommended that you [add ENV var
 ## List of ENV variables
 
 ```text
-# Tells next.js we're in development mode
+# Tells Next.js we're in development mode. You do not need a Vercel account for this.
 VERCEL_ENV="development"
 ```
 
 ```text
-# Allows node to work with local self-signed certificates.
+# Allows Node to work with local, self-signed certificates.
 NODE_TLS_REJECT_UNAUTHORIZED="0"
 ```
 
 ```text
-# Your local WordPress URL.
-LOCAL_WORDPRESS_API_URL="https://nextjswp.test/"
+# Your WordPress URL.
+WORDPRESS_URL="https://nextjs.wpengine.com/"
 ```
 
 ```text
-# Your development WordPress URL.
-DEV_WORDPRESS_API_URL="https://devwordpress.com"
-```
-
-```text
-# Your staging WordPress URL.
-STAGING_WORDPRESS_API_URL="https://stagingwordpress.com/"
-```
-
-```text
-# Your production WordPress URL.
-PROD_WORDPRESS_API_URL="https://productionwordpress.com/"
-```
-
-```text
-# This needs to match PREVIEW_SECRET_TOKEN constant in wp-config.php. It can be any random string.
-WORDPRESS_PREVIEW_SECRET="ANY_RANDOM_STRING_SEE_README"
+# This needs to match the WORDPRESS_PREVIEW_SECRET constant in wp-config.php. It can be any random string of text.
+WORDPRESS_PREVIEW_SECRET="ANY_RANDOM_STRING_OF_TEXT"
 ```
 
 ```text
@@ -59,7 +44,7 @@ WORDPRESS_APPLICATION_PASSWORD="YOUR_GENERATED_APPLICATION_PASSWORD"
 
 ```text
 # Your Algolia index name.
-NEXT_PUBLIC_LOCAL_ALGOLIA_INDEX_NAME="YOUR_ALGOLIA_INDEX_NAME"
+NEXT_PUBLIC_ALGOLIA_INDEX_NAME="YOUR_ALGOLIA_INDEX_NAME"
 ```
 
 ```text
