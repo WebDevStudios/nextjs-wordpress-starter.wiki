@@ -187,9 +187,9 @@ You need to enable the Gravity Forms REST-API:
 
 ## Enable Previews
 
-To enable previews, you'll need both a `PREVIEW_SECRET_TOKEN` constant in `wp-config.php` and `WORDPRESS_PREVIEW_SECRET` ENV variable in the frontend `.env` file.
+To enable previews, you'll need both a `WORDPRESS_PREVIEW_SECRET` constant in `wp-config.php` and `WORDPRESS_PREVIEW_SECRET` ENV variable in the frontend `.env` file.
 
-**The token can be any random string as long as they match in both locations!**
+**The token can be any random string, as long as they match in both locations!**
 
 WordPress:
 ```php
