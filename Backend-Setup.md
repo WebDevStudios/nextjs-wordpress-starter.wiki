@@ -194,7 +194,7 @@ To enable previews, you'll need both a `PREVIEW_SECRET_TOKEN` constant in `wp-co
 WordPress:
 ```php
 // wp-config.php
-define('PREVIEW_SECRET_TOKEN', 'ANY_RANDOM_STRING');
+define('WORDPRESS_PREVIEW_SECRET', 'ANY_RANDOM_STRING');
 ```
 
 Next.js:
