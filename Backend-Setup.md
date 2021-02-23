@@ -61,13 +61,13 @@ rm -rf wp-content && git clone git@github.com:WebDevStudios/nextjs-starter-wordp
 
 ### Step 4: Install Plugins
 
-There are two ways to install plugins, via TGM or Composer.
+There are **two** possible ways to install plugins, via TGM Plugin Activation or Composer.
 
 #### With TGM Plugin Activation
 
-The TGM Plugin Activation library can install most of the WordPress plugins needed in a single click.
+The TGM library can install most of the WordPress plugins needed in a single click.
 
-Click `Begin installing Plugins`
+After activating the theme, Click --> `Begin installing Plugins`
 
 ![screenshot](https://dl.dropbox.com/s/94pqj40fv34mc6a/Screen%20Shot%202021-02-23%20at%2008.27.16.png?dl=0)
 
