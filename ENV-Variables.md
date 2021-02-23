@@ -7,6 +7,7 @@ Next.js has robust support for ENV variables. ENV variables are for storing sens
 ## Table of Contents <!-- omit in toc -->
 - [.env.sample](#envsample)
 - [List of ENV variables](#list-of-env-variables)
+- [Add ENV Variables to Frontend Hosting](#add-env-variables-to-frontend-hosting)
 
 ## .env.sample
 
@@ -58,3 +59,11 @@ NEXT_PUBLIC_ALGOLIA_APPLICATION_ID="YOUR_ALGOLIA_APP_ID"
 # Your Algolia search only key.
 NEXT_PUBLIC_ALGOLIA_SEARCH_ONLY_KEY="YOUR_ALGOLIA_SEARCH_ONLY_KEY"
 ```
+
+## Add ENV Variables to Frontend Hosting
+
+Eventually, you'll need to add your ENV Variables to your host. The host needs these variables in order to run a build.
+
+List of hosts:
+
+- [Vercel](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/Add-ENV-Variables-to-Vercel)
