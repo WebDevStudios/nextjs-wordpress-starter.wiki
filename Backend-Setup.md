@@ -1,6 +1,6 @@
 # Introduction <!-- omit in toc -->
 
-The following steps will stand up a local install of WordPress.
+Turning WordPress into a Headless CMS isn't straightforward, so grab a cup of coffee because following these steps will take 20-30 minutes.
 
 ## Table of Contents <!-- omit in toc -->
 - [Dependencies](#dependencies)
