@@ -7,9 +7,13 @@ The following steps will stand up a local install of WordPress.
 - [Setup WordPress](#setup-wordpress)
   - [Step 1: Create a new site in Local](#step-1-create-a-new-site-in-local)
   - [Step 2: Clone the Next.js WordPress repo](#step-2-clone-the-nextjs-wordpress-repo)
-  - [Step 3: Install dependencies with Composer](#step-3-install-dependencies-with-composer)
-  - [Step 4: Configure `wp-config.php`](#step-4-configure-wp-configphp)
-  - [Step 5: Activate the WDS Headless theme](#step-5-activate-the-wds-headless-theme)
+  - [Step 3: Activate the WDS Headless theme](#step-3-activate-the-wds-headless-theme)
+  - [Step 4: Install Plugins](#step-4-install-plugins)
+    - [With TGM Plugin Activation](#with-tgm-plugin-activation)
+    - [With Composer](#with-composer)
+    - [Activate all the plugins:](#activate-all-the-plugins)
+    - [Update WP GraphQL Gutenberg](#update-wp-graphql-gutenberg)
+  - [Step 5: Configure `wp-config.php`](#step-5-configure-wp-configphp)
   - [Step 6: Create Pages](#step-6-create-pages)
   - [Step 7: Set Page Options](#step-7-set-page-options)
   - [Step 8: Set Permalinks](#step-8-set-permalinks)
@@ -17,7 +21,7 @@ The following steps will stand up a local install of WordPress.
 - [Setup Application Password](#setup-application-password)
 - [Setup WP Search with Algolia](#setup-wp-search-with-algolia)
   - [Push Content to Algolia](#push-content-to-algolia)
-- [Setup Gravity Forms](#setup-gravity-forms)
+- [Setup Gravity **Forms**](#setup-gravity-forms)
 - [Enable Previews](#enable-previews)
 - [Next Steps](#next-steps)
 
@@ -49,9 +53,27 @@ You'll need to change directories into your new WordPress install, remove `wp-co
 rm -rf wp-content && git clone git@github.com:WebDevStudios/nextjs-starter-wordpress.git wp-content
 ```
 
-### Step 3: Install dependencies with Composer
+### Step 3: Activate the WDS Headless theme
 
-This will bring in all the WordPress plugins needed to make WordPress work as a headless CMS.
+`Appearance --> Themes --> WDS Headless --> Activate`
+
+![screenshot](https://dl.dropbox.com/s/8ukcjy78qzm53pt/Screen%20Shot%202021-02-23%20at%2008.32.26.png?dl=0)
+
+### Step 4: Install Plugins
+
+There are two ways to install plugins, via TGM or Composer.
+
+#### With TGM Plugin Activation
+
+The TGM Plugin Activation library can install most of the WordPress plugins needed in a single click.
+
+Click `Begin installing Plugins`
+
+![screenshot](https://dl.dropbox.com/s/94pqj40fv34mc6a/Screen%20Shot%202021-02-23%20at%2008.27.16.png?dl=0)
+
+#### With Composer
+
+You could use Composer to download all WordPress plugins. Make sure you're in the `/wp-content` directory:
 
 ```bash
 cd wp-content
@@ -73,11 +95,20 @@ Members of the public can use all normal composer commands, but they all must be
 
 Learn more about [working with Composer](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/manage-plugins-with-composer).
 
-Finally, activate all the plugins:
+#### Activate all the plugins:
 
 ![screenshot](https://dl.dropbox.com/s/unljbimz3xj9oh6/Screen%20Shot%202021-02-17%20at%2010.46.28.png?dl=0)
 
-### Step 4: Configure `wp-config.php`
+
+#### Update WP GraphQL Gutenberg
+
+In order for WP GraphQL Gutenberg plugin to create `blockJSON`, you'll need to click this button to update the block registry:
+
+`GraphQL Gutenberg --> Update`
+
+![screenshot](https://dl.dropbox.com/s/s3fib8b2e954f4c/Screen%20Shot%202021-02-23%20at%2008.38.37.png?dl=0)
+
+### Step 5: Configure `wp-config.php`
 
 The follow constant needs to be in `wp-config.php`:
 
@@ -86,12 +117,6 @@ define('HEADLESS_FRONTEND_URL', 'http://localhost:3000/');
 ```
 
 Learn more about setting up [wp-config.php](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-config).
-
-### Step 5: Activate the WDS Headless theme
-
-`Appearance --> Themes --> WDS Headless --> Activate`
-
-![screenshot](https://dl.dropbox.com/s/9byck2fdehyhf3e/Screen%20Shot%202021-02-17%20at%2009.32.35.png?dl=0)
 
 ### Step 6: Create Pages
 
@@ -148,7 +173,7 @@ The frontend will need to authenticate with WordPress for some things, luckily, 
 
 1. `Users --> Profile --> Scroll to the bottom`
 2. Enter a name, e.g, `nextjs-wordpress-starter`
-3. Click --> Add New Application Password
+3. `Click --> Add New Application Password`
 
 Copy and paste this into a safe location. You will need to add both your WordPress username and Application password to the `.env` file for the frontend. Learn more about [ENV Variables](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables).
 
@@ -173,11 +198,11 @@ You can name the `Index name prefix` whatever you'd like.
 ### Push Content to Algolia
 
 1. Navigate to `Algolia Search --> Search Page`
-2. Click the blue button to "Re-index search page records"
+2. Click the blue button to `"Re-index search page records"`
 
 ![screenshot](https://dl.dropbox.com/s/gpirmrtnuzfsf0m/Screen%20Shot%202021-02-17%20at%2015.15.26.png?dl=0)
 
-## Setup Gravity Forms
+## Setup Gravity **Forms**
 
 You need to enable the Gravity Forms REST-API:
 
