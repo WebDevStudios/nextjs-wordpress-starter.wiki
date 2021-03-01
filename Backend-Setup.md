@@ -2,6 +2,8 @@
 
 Turning WordPress into a Headless CMS isn't straightforward, so grab a cup of coffee because following these steps will take 20-30 minutes.
 
+> ****Note: The following instructions assume you'll be standing up a fresh local.****
+
 ## Table of Contents <!-- omit in toc -->
 - [Dependencies](#dependencies)
 - [Setup WordPress](#setup-wordpress)
