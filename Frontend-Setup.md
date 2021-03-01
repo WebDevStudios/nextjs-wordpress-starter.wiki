@@ -40,13 +40,17 @@ npm i
 
 ENV variables are like constants in `wp-config.php`. They're required in order for things like authentication with WordPress and other 3rd party services.
 
-Copy the [sample ENV file](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/main/.env.sample)
+**Step 1: Copy the [sample ENV file](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/main/.env.sample):**
 
 ```bash
 cp .env.sample .env
 ```
 
-Modify the contents of `.env` to match your credentials as seen in the [ENV Variables](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables) documentation.
+**Step 2: Open the `.env` file in your code editor**
+
+**Step 3: Add your credentials**
+
+Learn more in the [ENV variables documentation](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables).
 
 ## Start the Development Server
 
