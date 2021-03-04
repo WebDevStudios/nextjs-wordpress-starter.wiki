@@ -2,6 +2,8 @@
 
 Turning WordPress into a Headless CMS isn't straightforward, so grab a cup of coffee because following these steps will take 20-30 minutes.
 
+> ****Note: The following instructions assume you'll be standing up a fresh local.****
+
 ## Table of Contents <!-- omit in toc -->
 - [Dependencies](#dependencies)
 - [Setup WordPress](#setup-wordpress)
@@ -48,6 +50,8 @@ Using [Local's user interface](https://localwp.com/), follow the instructions to
 ###  Step 2: Clone the [Next.js WordPress repo](https://github.com/WebDevStudios/nextjs-starter-wordpress)
 
 You'll need to change directories into your new WordPress install, remove `wp-content`, and clone the repo.
+
+> Note: This step will erase the `/wp-content` directory and replace it with the contents of our repo. If you're using a fresh install, this is fine. If not, make sure your have a backup of your data!
 
 ```bash
 rm -rf wp-content && git clone git@github.com:WebDevStudios/nextjs-starter-wordpress.git wp-content

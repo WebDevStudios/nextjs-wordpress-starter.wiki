@@ -40,13 +40,17 @@ npm i --legacy-peer-deps
 
 ENV variables are like constants in `wp-config.php`. They're required in order for things like authentication with WordPress and other 3rd party services.
 
-Copy the [sample ENV file](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/main/.env.sample), then modify it to match your credentials:
+**Step 1: Copy the [sample ENV file](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/main/.env.sample):**
 
 ```bash
 cp .env.sample .env
 ```
 
-Learn more about the [ENV Variables](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables)
+**Step 2: Open the `.env` file in your code editor**
+
+**Step 3: Add your credentials and save the file**
+
+Learn more about configuring in the [ENV Var documentation](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables).
 
 ## Start the Development Server
 
