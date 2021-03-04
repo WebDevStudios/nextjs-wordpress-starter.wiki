@@ -33,7 +33,7 @@ cd nextjs-wordpress-starter
 **Step 3: Install dependencies**
 
 ```bash
-npm i
+npm i --legacy-peer-deps
 ```
 
 ## Setup ENV Variables
