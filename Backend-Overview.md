@@ -4,7 +4,8 @@ This describes how information is passed to and from the frontend, through Next.
 back to WordPress.
 
 ## Table of Contents <!-- omit in toc -->
-
+- [Overall Architecture](#overall-architecture)
+- [Handling dynamic data](#handling-dynamic-data)
 ## Overall Architecture
 
 Next.js, as used in this starter, is not a purely static site. Functions in
