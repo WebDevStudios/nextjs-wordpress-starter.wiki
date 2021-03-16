@@ -29,7 +29,7 @@
 - Overview
   - Folder Structure
   - Apollo Client
-- WP GraphQL
+- [WP GraphQL](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-graphql)
 - Dynamic
   - 404 page
   - Blog archive

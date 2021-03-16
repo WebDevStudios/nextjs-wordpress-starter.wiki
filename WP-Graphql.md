@@ -3,7 +3,9 @@
 This describes the use of GraphQL and the [WP GraphQL plugin](https://www.wpgraphql.com/).
 
 ## Table of Contents <!-- omit in toc -->
-
+- [How is GraphQL Different?](#how-is-graphql-different)
+- [What is WP GraphQL?](#what-is-wp-graphql)
+- [Extending WP GraphQL](#extending-wp-graphql)
 
 ## How is GraphQL Different?
 
@@ -165,3 +167,28 @@ This would then return a JSON object formatted like the query:
 In addition to filtering out unnecessary information, GraphQL also allows
 a single query to pull back related information that would otherwise require
 another API request.
+
+## What is WP GraphQL?
+
+WP GraphQL is a plugin that creates a GraphQL schema for WordPress. The
+endpoint is `/graphql`.
+
+Because GraphQL is strongly typed, the API is explorable. The WP GraphQL
+plugin comes with [GraphiQL](https://github.com/graphql/graphiql), an
+in-browser explorer that allows exploration of the entire API. You can
+find it in the WordPress admin screen under GraphQL > GraphiQL IDE.
+
+## Extending WP GraphQL
+
+The WP GraphQL plugin can be extended to show custom post types and
+custom meta fields. The WordPress Starter already has several plugins
+installed to do just this:
+
+- Add WPGraphQL SEO (for Yoast SEO)
+- WP GraphQL Gutenberg (adds the full JSON objects for individual blocks)
+- WPGraphQL for Advanced Custom Fields (adds meta fields from ACF)
+- WPGraphQL for Gravity Forms
+- WPGraphQL Tax Query
+
+Information about extending WP GraphQL directly can be found at the
+[WP GraphQL developer documentation](https://www.wpgraphql.com/developer-reference/).
