@@ -27,7 +27,7 @@
 ## Backend Development
 
 - [Overview](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/backend-overview)
-  - Folder Structure
+  - [Folder Structure](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/folder-structure)
   - Apollo Client
 - [WP GraphQL](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-graphql)
 - Dynamic

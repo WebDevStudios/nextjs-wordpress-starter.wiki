@@ -47,3 +47,24 @@ This folder contains useful functions for the frontend. Of note:
 
 ## `lib`
 
+This folder contains the functions for communicating with the different
+APIs in the project. There is a folder for each distinct API with a
+`connector.js` file for managing that connection:
+
+- `wordpress`: for communicating with the headless WordPress install. The
+  majority of work will be in this folder.
+- `frontend`: for allowing the browser to communicate with the Next.js API
+  endpoints. More on this setup is in the [Overview][ov] section.
+- `algolia`: for communicating with the Algolia search API.
+
+[ov]: https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/backend-overview
+
+Within the folders, files are organized by feature. A typical feature will
+have a GraphQL query and a function to handle calling that query. That
+function will be called by the appropriate page elsewhere in the project.
+
+In the `wordpress` folder, there are two folders worth pointing out:
+- `_partials` contains fragments of GraphQL queries that are used in
+  multiple places.
+- `_global` contains functions that are not tied to particular features,
+  especially ones used in the creation of pages.
