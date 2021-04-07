@@ -60,6 +60,12 @@ NEXT_PUBLIC_ALGOLIA_APPLICATION_ID="YOUR_ALGOLIA_APP_ID"
 NEXT_PUBLIC_ALGOLIA_SEARCH_ONLY_KEY="YOUR_ALGOLIA_SEARCH_ONLY_KEY"
 ```
 
+```text
+# The external URL's that your images are hosted on.
+# See https://nextjs.org/docs/basic-features/image-optimization#domains
+NEXT_PUBLIC_IMAGE_DOMAINS="nextjs.wpengine.com, nextjsdevstart.wpengine.com, nextjswp.test"
+```
+
 ## Add ENV Variables to Frontend Hosting
 
 Eventually, you'll need to add your ENV Variables to your host. The host needs these variables in order to run a build.
