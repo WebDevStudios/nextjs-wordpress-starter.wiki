@@ -169,7 +169,7 @@ You'll need to create at least one menu, `Primary`. Additionally, you can create
 3. Click "Save Menu"
 4. Add menu items as needed
 
-![screenshot](https://dl.dropbox.com/s/pbovmfi66tkeyn8/Screen%20Shot%202021-02-17%20at%2009.24.14.png?dl=0)
+![screenshot](https://dl.dropbox.com/s/3826fd6pvnthb8s/Screen%20Shot%202021-04-12%20at%2013.21.51.png?dl=0)
 
 ## Setup Application Password
 
