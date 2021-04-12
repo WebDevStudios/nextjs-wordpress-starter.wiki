@@ -38,7 +38,7 @@ define('PREVIEW_SECRET_TOKEN', 'ANY_RANDOM_STRING');
 
 ## GRAPHQL_JWT_AUTH_SECRET_KEY
 
-The `GRAPHQL_JWT_AUTH_SECRET_KEY allows the frontend to auth with the backend. Learn more about setting up the [WPGraphQL JWT plugin](https://www.wpgraphql.com/extenstion-plugins/wpgraphql-jwt-authentication/)
+The `GRAPHQL_JWT_AUTH_SECRET_KEY allows the frontend to auth with the backend. Learn more about setting up the [WPGraphQL JWT plugin](https://www.wpgraphql.com/extenstion-plugins/wpgraphql-jwt-authentication/).
 
 ```php
 define('GRAPHQL_JWT_AUTH_SECRET_KEY', 'YOUR_JWT_SECRET_KEY');
