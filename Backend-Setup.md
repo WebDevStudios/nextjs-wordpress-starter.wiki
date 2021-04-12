@@ -142,7 +142,7 @@ Set static pages:
 
 Set the custom 404 page:
 
-`Additional Settings --> Custom Pages --> 404 Error Page`
+`Headless Config --> Options`
 
 ![screenshot](https://dl.dropbox.com/s/jvo0go66j2pqgp1/Screen%20Shot%202021-02-17%20at%2009.21.20.png?dl=0)
 
@@ -165,7 +165,7 @@ You'll need to create at least one menu, `Primary`. Additionally, you can create
 `Appearance --> Menus`
 
 1. Menu Name: `Primary`
-2. Display location: `Header Menu`
+2. Display location: `Primary Menu`
 3. Click "Save Menu"
 4. Add menu items as needed
 
