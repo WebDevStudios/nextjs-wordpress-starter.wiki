@@ -5,6 +5,7 @@ There are two constants required in `wp-config.php` to help the Next.js work wit
 ## Table of Contents <!-- omit in toc -->
 - [HEADLESS_FRONTEND_URL](#headless_frontend_url)
 - [PREVIEW_SECRET_TOKEN](#preview_secret_token)
+- [GRAPHQL_JWT_AUTH_SECRET_KEY](#graphql_jwt_auth_secret_key)
 
 ## HEADLESS_FRONTEND_URL
 
