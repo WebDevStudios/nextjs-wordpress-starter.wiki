@@ -32,7 +32,7 @@ Turning WordPress into a Headless CMS isn't straightforward, so grab a cup of co
 Before you get started, make sure you have the following dependencies installed on your computer:
 
 - [Local WP](https://localwp.com/)
-- [Composer](https://getcomposer.org/)
+- [Composer](https://getcomposer.org/) v1
 
 You will also need the following premium WordPress plugins:
 
@@ -90,13 +90,13 @@ cd wp-content
 Because WDS relies heavy on commercial plugins like ACF Pro and Gravity Forms, we have split the installation in two, one for WebDevStudios team members:
 
 ```bash
-composer install
+composer self-update --1 && composer install
 ```
 
 And one for the general public:
 
 ```bash
-COMPOSER=composer-public.json composer install
+COMPOSER=composer-public.json composer self-update --1 && composer install
 ```
 
 Members of the public can use all normal composer commands, but they all must be prefixed with `COMPOSER=composer-public.json`. Functionality for ACF and GravityForms will be reduced or absent.
