@@ -51,7 +51,7 @@ Using [Local's user interface](https://localwp.com/), follow the instructions to
 
 ![screenshot](https://dl.dropbox.com/s/1hkfo6ncdlepf82/Screen%20Shot%202021-02-17%20at%2015.10.42.png?dl=0)
 
-###  Step 2: Clone the [WordPress repo](https://github.com/WebDevStudios/wds-headless-wordpress)
+###  Step 2: Clone the [WDS Headless WordPress repo](https://github.com/WebDevStudios/wds-headless-wordpress)
 
 You'll need to change directories into your new WordPress install, remove `wp-content`, and clone the repo.
 
