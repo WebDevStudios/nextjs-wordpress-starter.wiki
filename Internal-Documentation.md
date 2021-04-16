@@ -22,10 +22,9 @@ https://github.com/WebDevStudios/nextjs-starter-wordpress
 
 ## WP Engine
 
-There are 3 WordPress environments on WP Engine:
+There are 2 WordPress environments on WP Engine:
 
 - [Develop](https://nextjsdevstart.wpengine.com/wp-admin/)
-- [Staging](https://nextjsstgstart.wpengine.com/wp-admin/)
 - [Production](https://nextjs.wpengine.com/wp-admin)
 
 Use the orange "WebDevStudios Login" button to log in.
