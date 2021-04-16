@@ -8,7 +8,7 @@ Turning WordPress into a Headless CMS isn't straightforward, so grab a cup of co
 - [Dependencies](#dependencies)
 - [Setup WordPress](#setup-wordpress)
   - [Step 1: Create a new site in Local](#step-1-create-a-new-site-in-local)
-  - [Step 2: Clone the WDS Headless WordPress repo](#step-2-clone-the-wordpress-repo)
+  - [Step 2: Clone the WDS Headless WordPress repo](#step-2-clone-the-wds-headless-wordpress-repo)
   - [Step 3: Activate the WDS Headless theme](#step-3-activate-the-wds-headless-theme)
   - [Step 4: Install Plugins](#step-4-install-plugins)
     - [With TGM Plugin Activation](#with-tgm-plugin-activation)
