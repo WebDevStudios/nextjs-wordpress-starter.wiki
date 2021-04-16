@@ -2,7 +2,7 @@
 
 - [Wiki Home](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki)
 - [View Demo](https://nextjs-wordpress-starter.vercel.app/)
-- [Interested in contributing?](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/main/.github/CONTRIBUTING.md)
+- [Interested in contributing?](https://github.com/WebDevStudios/nextjs-wordpress-starter/blob/main/CONTRIBUTING.md)
 
 ## Local Setup
 
