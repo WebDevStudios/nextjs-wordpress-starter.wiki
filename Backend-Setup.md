@@ -96,7 +96,7 @@ composer self-update --1 && composer install
 And one for the general public:
 
 ```bash
-COMPOSER=composer-public.json composer self-update --1 && composer install
+composer self-update --1 && COMPOSER=composer-public.json composer install
 ```
 
 Members of the public can use all normal composer commands, but they all must be prefixed with `COMPOSER=composer-public.json`. Functionality for ACF and GravityForms will be reduced or absent.
