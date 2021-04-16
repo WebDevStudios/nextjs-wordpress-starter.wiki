@@ -66,6 +66,11 @@ NEXT_PUBLIC_ALGOLIA_SEARCH_ONLY_KEY="YOUR_ALGOLIA_SEARCH_ONLY_KEY"
 NEXT_PUBLIC_IMAGE_DOMAINS="nextjs.wpengine.com, nextjsdevstart.wpengine.com, nextjswp.test"
 ```
 
+```text
+# Your WordPress URL.
+NEXTAUTH_URL="https://nextjs.wpengine.com/"
+```
+
 ## Add ENV Variables to Frontend Hosting
 
 Eventually, you'll need to add your ENV Variables to your host. The host needs these variables in order to run a build.
