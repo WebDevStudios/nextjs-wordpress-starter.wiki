@@ -190,7 +190,7 @@ The frontend will need to authenticate with WordPress for some things, luckily, 
 2. Enter a name, e.g, `nextjs-wordpress-starter`
 3. `Click --> Add New Application Password`
 
-Copy and paste this into a safe location. You will need to add both your WordPress username and Application password to the `.env` file for the frontend. Learn more about [ENV Variables](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables).
+Copy and paste the password into a safe location. You will need to add both your **WordPress username** and Application password to the `.env` file for the frontend. Learn more about [ENV Variables](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/env-variables).
 
 ![screenshot](https://dl.dropbox.com/s/8lwi51hv9n0hxpe/Screen%20Shot%202021-02-17%20at%2015.05.56.png?dl=0)
 
