@@ -114,10 +114,21 @@ In order for WP GraphQL Gutenberg plugin to create `blockJSON`, you'll need to c
 
 ### Step 5: Configure `wp-config.php`
 
-The follow constant needs to be in `wp-config.php`:
+The follow constants needs to be in `wp-config.php`:
 
 ```php
+// The URL of the Next.js WordPress Starter
 define('HEADLESS_FRONTEND_URL', 'http://localhost:3000/');
+```
+
+```php
+// Any random string
+define('PREVIEW_SECRET_TOKEN', 'ANY_RANDOM_STRING');
+```
+
+```php
+// https://www.wpgraphql.com/extenstion-plugins/wpgraphql-jwt-authentication/
+define( 'GRAPHQL_JWT_AUTH_SECRET_KEY', 'your-secret-token' );
 ```
 
 Learn more about setting up [wp-config.php](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-config).
