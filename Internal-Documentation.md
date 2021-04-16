@@ -6,6 +6,7 @@ The following information pertains to internal tools and workflows required to m
 - [Introduction](#introduction)
   - [WordPress Github Repo](#wordpress-github-repo)
   - [WP Engine](#wp-engine)
+  - [Assertions](#assertions)
   - [Chromatic](#chromatic)
   - [Migrate DB Pro](#migrate-db-pro)
   - [Algolia](#algolia)
@@ -29,13 +30,28 @@ There are 3 WordPress environments on WP Engine:
 
 Use the orange "WebDevStudios Login" button to log in.
 
+## Assertions
+
+Assertions (linting) occurs via Github Actions and is triggered on either a pull request or a manually.
+
+To trigger a manual run via your local:
+
+```bash
+gh run list --workflow=assertions.yml
+```
+> Note: This requires the Github CLI
+
+To trigger a manual run via GUI:
+
+![screenshot](https://dl.dropbox.com/s/oh3oi3sutpamz2c/Screen%20Shot%202021-04-16%20at%2007.52.04.png?dl=0)
+
 ## Chromatic
 
-This project supports UI review via Chromatic, which is triggered via Github Actions.
+This project supports UI review via Chromatic via Github Actions triggered on a pull request.
 
 View this project's [Chromatic](https://chromatic.com/library?appId=5fe0becf19ad53002147b034&branch=staging) by logging in with your WDS Github account.
 
-###1Password
+### 1Password
 
 All of the credentials are in the following vault:
 
