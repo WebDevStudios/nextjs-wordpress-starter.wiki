@@ -7,7 +7,7 @@ To ensure that all contributors formatting their code the same, our Next.js Star
 - [Prettier](https://prettier.io/)
 - [Stylelint](https://stylelint.io/)
 
-We also use tools like [Husky](https://github.com/typicode/husky) and [Lint-Staged](https://github.com/okonet/lint-staged) to prevent "bad commits" from being checked in.
+We also use pre-commit hooks to prevent "bad commits" from being checked in.
 
 ## VS Code Support
 
