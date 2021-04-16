@@ -45,13 +45,17 @@ You will also need the following premium WordPress plugins:
 
 Using [Local's user interface](https://localwp.com/), follow the instructions to create a new WordPress install.
 
+- NGINX or Apache
+- PHP 7.4 or 8
+- MySQL 5 or 8 
+
 ![screenshot](https://dl.dropbox.com/s/1hkfo6ncdlepf82/Screen%20Shot%202021-02-17%20at%2015.10.42.png?dl=0)
 
 ###  Step 2: Clone the [Next.js WordPress repo](https://github.com/WebDevStudios/nextjs-starter-wordpress)
 
 You'll need to change directories into your new WordPress install, remove `wp-content`, and clone the repo.
 
-> Note: This step will erase the `/wp-content` directory and replace it with the contents of our repo. If you're using a fresh install, this is fine. If not, make sure your have a backup of your data!
+> Note: This step will erase the `/wp-content` directory and replace it with the contents of our repo. If you're using a fresh install, this is fine. If not, make sure you have a backup of your data!
 
 ```bash
 rm -rf wp-content && git clone git@github.com:WebDevStudios/nextjs-starter-wordpress.git wp-content
