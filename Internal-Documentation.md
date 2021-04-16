@@ -4,7 +4,7 @@ The following information pertains to internal tools and workflows required to m
 
 ## Table of Contents <!-- omit in toc -->
 - [Introduction](#introduction)
-  - [WordPress Github Repo](#wordpress-github-repo)
+  - [WDS Headless WordPress](#wds-headless-wordpress)
   - [WP Engine](#wp-engine)
   - [Assertions](#assertions)
   - [Chromatic](#chromatic)
@@ -12,11 +12,11 @@ The following information pertains to internal tools and workflows required to m
   - [Algolia](#algolia)
   - [Copy WP Engine Environments](#copy-wp-engine-environments)
 
-## WordPress Github Repo
+## WDS Headless WordPress
 
 There is a Github repo for WordPress. This repo manages plugins and the headless theme. Future projects should probably mimic this setup:
 
-https://github.com/WebDevStudios/nextjs-starter-wordpress
+https://github.com/WebDevStudios/wds-headless-wordpress
 
 **Note: There is no frontend for WordPress**-- but it is running a headless theme which houses `/acf-json` and other headless-related functions.
 
