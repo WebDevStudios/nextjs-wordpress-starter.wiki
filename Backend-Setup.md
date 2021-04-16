@@ -87,7 +87,7 @@ Instead of using the TGM library, you can use Composer to download all WordPress
 cd wp-content
 ```
 
-> Because WDS relies heavy on commercial plugins like ACF Pro and Gravity Forms, we have split the installation in two, one for WebDevStudios team members:
+Because WDS relies heavy on commercial plugins like ACF Pro and Gravity Forms, we have split the installation in two, one for WebDevStudios team members:
 
 ```bash
 composer install
@@ -120,18 +120,18 @@ In order for WP GraphQL Gutenberg plugin to create `blockJSON`, you'll need to c
 The follow constants needs to be in `wp-config.php`:
 
 ```php
-// The URL of the Next.js WordPress Starter
-define('HEADLESS_FRONTEND_URL', 'http://localhost:3000/');
+// The URL of the Next.js WordPress Starter.
+define( 'HEADLESS_FRONTEND_URL', 'http://localhost:3000/' );
 ```
 
 ```php
-// Any random string
-define('PREVIEW_SECRET_TOKEN', 'ANY_RANDOM_STRING');
+// Any random string.
+define( 'PREVIEW_SECRET_TOKEN', 'ANY_RANDOM_STRING');
 ```
 
 ```php
 // https://www.wpgraphql.com/extenstion-plugins/wpgraphql-jwt-authentication/
-define( 'GRAPHQL_JWT_AUTH_SECRET_KEY', 'your-secret-token' );
+define(. 'GRAPHQL_JWT_AUTH_SECRET_KEY', 'your-secret-token' );
 ```
 
 Learn more about setting up [wp-config.php](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-config).
