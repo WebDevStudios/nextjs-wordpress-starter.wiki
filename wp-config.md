@@ -1,6 +1,6 @@
 # Introduction <!-- omit in toc -->
 
-There are two constants required in `wp-config.php` to help the Next.js work with WordPress.
+There are three constants required in `wp-config.php` to help the Next.js work with WordPress.
 
 ## Table of Contents <!-- omit in toc -->
 - [HEADLESS_FRONTEND_URL](#headless_frontend_url)
