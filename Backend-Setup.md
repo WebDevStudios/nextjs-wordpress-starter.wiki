@@ -51,14 +51,14 @@ Using [Local's user interface](https://localwp.com/), follow the instructions to
 
 ![screenshot](https://dl.dropbox.com/s/1hkfo6ncdlepf82/Screen%20Shot%202021-02-17%20at%2015.10.42.png?dl=0)
 
-###  Step 2: Clone the [WordPress repo](https://github.com/WebDevStudios/nextjs-starter-wordpress)
+###  Step 2: Clone the [WordPress repo](https://github.com/WebDevStudios/wds-headless-wordpress)
 
 You'll need to change directories into your new WordPress install, remove `wp-content`, and clone the repo.
 
 > Note: This step will erase the `/wp-content` directory and replace it with the contents of our repo. If you're using a fresh install, this is fine. If not, make sure you have a backup of your data!
 
 ```bash
-rm -rf wp-content && git clone https://github.com/WebDevStudios/nextjs-starter-wordpress.git wp-content
+rm -rf wp-content && git clone https://github.com/WebDevStudios/wds-headless-wordpress.git wp-content
 ```
 
 ### Step 3: Activate the WDS Headless theme
