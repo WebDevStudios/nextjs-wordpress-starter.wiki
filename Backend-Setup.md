@@ -131,7 +131,7 @@ define( 'PREVIEW_SECRET_TOKEN', 'ANY_RANDOM_STRING');
 
 ```php
 // https://www.wpgraphql.com/extenstion-plugins/wpgraphql-jwt-authentication/
-define(. 'GRAPHQL_JWT_AUTH_SECRET_KEY', 'your-secret-token' );
+define( 'GRAPHQL_JWT_AUTH_SECRET_KEY', 'your-secret-token' );
 ```
 
 Learn more about setting up [wp-config.php](https://github.com/WebDevStudios/nextjs-wordpress-starter/wiki/wp-config).
